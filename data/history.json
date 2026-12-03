@@ -1216,9 +1216,9 @@
       "vendor": "Adobe Experience Cloud",
       "title": "Central Release Notes | Adobe CX Enterprise",
       "url": "https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current",
-      "published_at": "2026-11-01T00:00:00Z",
-      "updated_at": "2026-11-01T00:00:00Z",
-      "date_raw": "2026-11-01",
+      "published_at": "2026-12-01T00:00:00Z",
+      "updated_at": "2026-12-01T00:00:00Z",
+      "date_raw": "2026-12-01",
       "first_discovered_at": "2026-11-18T01:32:59Z"
     },
     "3ae739f62c369b8a325439fb6a3d34906cea1b0322c52bb19ed5f0dc368169fa": {
@@ -5433,9 +5433,152 @@
       "updated_at": "2026-12-01T08:00:00Z",
       "date_raw": "Tue, 01 Dec 2026 08:00:00 GMT",
       "first_discovered_at": "2026-12-02T15:35:34Z"
+    },
+    "66d6f3217d796a6445d801622b1078615ddad04b42cfe33173c611b5c5ce0492": {
+      "item_id": "66d6f3217d796a6445d801622b1078615ddad04b42cfe33173c611b5c5ce0492",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Cloud WAN now supports Policy Dry Run",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
+      "published_at": "2026-12-02T20:00:00Z",
+      "updated_at": "2026-12-02T20:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "first_discovered_at": "2026-12-03T20:09:51Z"
+    },
+    "232ed29bb6c75aeefa5848ee2ac9f858ff525f85f4ead83950223870b0b43bc4": {
+      "item_id": "232ed29bb6c75aeefa5848ee2ac9f858ff525f85f4ead83950223870b0b43bc4",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Ops Agent code change risk analysis is now generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+      "published_at": "2026-12-02T16:00:00Z",
+      "updated_at": "2026-12-02T16:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 16:00:00 GMT",
+      "first_discovered_at": "2026-12-03T20:09:51Z"
+    },
+    "2d16cb5cc9edb713f281c4b9b12119930f501e9b1ff461d3ce1f0a22280e69cd": {
+      "item_id": "2d16cb5cc9edb713f281c4b9b12119930f501e9b1ff461d3ce1f0a22280e69cd",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "published_at": "2026-12-02T16:00:00Z",
+      "updated_at": "2026-12-02T16:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 16:00:00 GMT",
+      "first_discovered_at": "2026-12-03T20:09:51Z"
+    },
+    "37df72dd98262f40995912d61c91cd1f9b7b264a01e7b1cea206b0687d8991a8": {
+      "item_id": "37df72dd98262f40995912d61c91cd1f9b7b264a01e7b1cea206b0687d8991a8",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+      "published_at": "2026-12-02T08:24:00Z",
+      "updated_at": "2026-12-02T08:24:00Z",
+      "date_raw": "Wed, 02 Dec 2026 08:24:00 GMT",
+      "first_discovered_at": "2026-12-03T20:09:51Z"
+    },
+    "749de60b31a7f8c43a34495b28ebbf5bdfb9d8dc8f86bbe5984c3a180f5c55ec": {
+      "item_id": "749de60b31a7f8c43a34495b28ebbf5bdfb9d8dc8f86bbe5984c3a180f5c55ec",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+      "published_at": "2026-12-02T08:00:00Z",
+      "updated_at": "2026-12-02T08:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-03T20:09:51Z"
+    },
+    "242cf9a05ebc7165577f1593c28a4851a4d240dce7bf01d1523585e4214d93a5": {
+      "item_id": "242cf9a05ebc7165577f1593c28a4851a4d240dce7bf01d1523585e4214d93a5",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+      "published_at": "2026-12-02T08:00:00Z",
+      "updated_at": "2026-12-02T08:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-03T20:09:51Z"
+    },
+    "831ceec12143583eec73aceded3f78269057dcfc553714b178c0e0bb1acb0bf4": {
+      "item_id": "831ceec12143583eec73aceded3f78269057dcfc553714b178c0e0bb1acb0bf4",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Ops Agent adds constellations for cross-team incident response",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+      "published_at": "2026-12-02T08:00:00Z",
+      "updated_at": "2026-12-02T08:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-03T20:09:51Z"
+    },
+    "817ef49c83976ccdd859bdba3844d2be72b5cc595dd1ce88fd54013e76256d3f": {
+      "item_id": "817ef49c83976ccdd859bdba3844d2be72b5cc595dd1ce88fd54013e76256d3f",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Ops Agent integrates with Well-Architected optimization",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+      "published_at": "2026-12-02T08:00:00Z",
+      "updated_at": "2026-12-02T08:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-03T20:09:51Z"
+    },
+    "2ee0a4903aa137a77fe6a13fa5143420b1ec7eadaaf617d2983d797f2d44f07e": {
+      "item_id": "2ee0a4903aa137a77fe6a13fa5143420b1ec7eadaaf617d2983d797f2d44f07e",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+      "published_at": "2026-12-02T08:00:00Z",
+      "updated_at": "2026-12-02T08:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-03T20:09:51Z"
+    },
+    "19c57c3324054843e9602056ff814730d6e1a0fc3da7be45a1b8e7f18ce1a319": {
+      "item_id": "19c57c3324054843e9602056ff814730d6e1a0fc3da7be45a1b8e7f18ce1a319",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+      "published_at": "2026-12-02T08:00:00Z",
+      "updated_at": "2026-12-02T08:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-03T20:09:51Z"
+    },
+    "605f4d6572a5523e2b16136be902d220b31d14fdc891f0a3a938c2bb5d3dd7e2": {
+      "item_id": "605f4d6572a5523e2b16136be902d220b31d14fdc891f0a3a938c2bb5d3dd7e2",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+      "published_at": "2026-12-02T08:00:00Z",
+      "updated_at": "2026-12-02T08:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-03T20:09:51Z"
+    },
+    "ecad4ff35e3e1ff21afd3f6910eec735e887faa90dcb201d8233262858d00cf3": {
+      "item_id": "ecad4ff35e3e1ff21afd3f6910eec735e887faa90dcb201d8233262858d00cf3",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "published_at": "2026-12-02T08:00:00Z",
+      "updated_at": "2026-12-02T08:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-03T20:09:51Z"
+    },
+    "680a109657d1bd53a7ea4e071d225d5ac53bfe2d713aea1397bc4dc758338bff": {
+      "item_id": "680a109657d1bd53a7ea4e071d225d5ac53bfe2d713aea1397bc4dc758338bff",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+      "published_at": "2026-12-02T08:00:00Z",
+      "updated_at": "2026-12-02T08:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-03T20:09:51Z"
     }
   },
-  "last_run_at": "2026-12-02T15:35:34Z",
+  "last_run_at": "2026-12-03T20:09:51Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
