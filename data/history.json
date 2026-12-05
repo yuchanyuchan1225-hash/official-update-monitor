@@ -5576,9 +5576,42 @@
       "updated_at": "2026-12-02T08:00:00Z",
       "date_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
       "first_discovered_at": "2026-12-03T20:09:51Z"
+    },
+    "a5c58bff5012a34d5966f2502fcd8ae3f12c557056c08d7a3853143e0e5f8d6a": {
+      "item_id": "a5c58bff5012a34d5966f2502fcd8ae3f12c557056c08d7a3853143e0e5f8d6a",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Interconnect - last mile is now generally available with Megaport",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+      "published_at": "2026-12-04T22:55:00Z",
+      "updated_at": "2026-12-04T22:55:00Z",
+      "date_raw": "Fri, 04 Dec 2026 22:55:00 GMT",
+      "first_discovered_at": "2026-12-05T01:45:55Z"
+    },
+    "ff44043e12f4de960ab2a4eea33f313f5ab1b7adba01c610da894c5c135adac6": {
+      "item_id": "ff44043e12f4de960ab2a4eea33f313f5ab1b7adba01c610da894c5c135adac6",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview/",
+      "published_at": "2026-12-02T15:00:00Z",
+      "updated_at": "2026-12-02T15:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 15:00:00 GMT",
+      "first_discovered_at": "2026-12-05T01:45:55Z"
+    },
+    "0856716c99289c37057cc49ce72c88fd65465cbc6db4fd626e773a028022fe55": {
+      "item_id": "0856716c99289c37057cc49ce72c88fd65465cbc6db4fd626e773a028022fe55",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS CodeDeploy agent now supports macOS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/",
+      "published_at": "2026-12-02T08:00:00Z",
+      "updated_at": "2026-12-02T08:00:00Z",
+      "date_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-05T01:45:55Z"
     }
   },
-  "last_run_at": "2026-12-03T20:09:51Z",
+  "last_run_at": "2026-12-05T01:45:55Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -5801,6 +5834,7 @@
     "acfb1cd29f7098d9f6abcc544895901951d876a7bf537af7e01cb03ade4386a3": "2026-12-02T15:35:34Z",
     "1fae3909dbb565ff5e6b12855056a2eef1d1422e6a8a834bc5c8a1388a1c5bef": "2026-12-02T15:35:34Z",
     "c0cbfd7be314a61c266742ccc5a74a16779398e5c44ecab4350fb85af894e588": "2026-12-02T15:35:34Z",
-    "f9bad13d1d5b6deb4407c4fc0d86edcd261ce35dfe9545b59b2e9508c5333764": "2026-12-02T15:35:34Z"
+    "f9bad13d1d5b6deb4407c4fc0d86edcd261ce35dfe9545b59b2e9508c5333764": "2026-12-02T15:35:34Z",
+    "7034c9fb2596d48a875a3dbeccd9a3d597999b4448e6db19809869bd679ed0dc": "2026-12-05T01:45:55Z"
   }
 }
