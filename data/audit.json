@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-05T01:45:55Z",
+  "run_at": "2026-12-06T00:57:01Z",
   "sources": [
     {
-      "run_at": "2026-12-05T01:45:55Z",
+      "run_at": "2026-12-06T00:57:01Z",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
       "source_url": "https://aws.amazon.com/new/feed/",
@@ -12,12 +12,12 @@
       "final_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "content_type": "application/rss+xml",
       "items_parsed": 100,
-      "new_items": 3,
-      "recent_new_items": 1,
+      "new_items": 1,
+      "recent_new_items": 0,
       "error": null
     },
     {
-      "run_at": "2026-12-05T01:45:55Z",
+      "run_at": "2026-12-06T00:57:01Z",
       "source_id": "azure_updates",
       "vendor": "Azure",
       "source_url": "https://azure.microsoft.com/en-us/updates/",
@@ -32,7 +32,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-05T01:45:55Z",
+      "run_at": "2026-12-06T00:57:01Z",
       "source_id": "meta_marketing_api",
       "vendor": "Meta Marketing API",
       "source_url": "https://developers.facebook.com/docs/graph-api/changelog/versions/?locale=en_US",
@@ -47,7 +47,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-05T01:45:55Z",
+      "run_at": "2026-12-06T00:57:01Z",
       "source_id": "salesforce_release_notes",
       "vendor": "Salesforce",
       "source_url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_change_log.htm&language=en_US&type=5",
@@ -62,7 +62,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-05T01:45:55Z",
+      "run_at": "2026-12-06T00:57:01Z",
       "source_id": "hubspot_product_blog",
       "vendor": "HubSpot",
       "source_url": "https://product.hubspot.com/blog/rss.xml",
@@ -77,7 +77,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-05T01:45:55Z",
+      "run_at": "2026-12-06T00:57:01Z",
       "source_id": "adobe_experience_cloud",
       "vendor": "Adobe Experience Cloud",
       "source_url": "https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current",
@@ -92,7 +92,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-05T01:45:55Z",
+      "run_at": "2026-12-06T00:57:01Z",
       "source_id": "braze_releases",
       "vendor": "Braze",
       "source_url": "https://www.braze.com/docs/releases",
@@ -107,7 +107,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-05T01:45:55Z",
+      "run_at": "2026-12-06T00:57:01Z",
       "source_id": "dotdigital_personalization",
       "vendor": "Dotdigital",
       "source_url": "https://personalization.help.dotdigital.com/en/articles/18226397-4-november-2026-personalization-release-notes",
@@ -124,53 +124,17 @@
   ],
   "new_items": [
     {
-      "item_id": "a5c58bff5012a34d5966f2502fcd8ae3f12c557056c08d7a3853143e0e5f8d6a",
+      "item_id": "9062bd24de0be40ef23bdf2c57e53ac8c044517db21b200282c8b18248f5c9d5",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "AWS Interconnect - last mile is now generally available with Megaport",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
-      "published_at": "2026-12-04T22:55:00Z",
-      "updated_at": "2026-12-04T22:55:00Z",
-      "date_raw": "Fri, 04 Dec 2026 22:55:00 GMT",
-      "first_discovered_at": "2026-12-05T01:45:55Z"
-    },
-    {
-      "item_id": "ff44043e12f4de960ab2a4eea33f313f5ab1b7adba01c610da894c5c135adac6",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview/",
-      "published_at": "2026-12-02T15:00:00Z",
-      "updated_at": "2026-12-02T15:00:00Z",
-      "date_raw": "Wed, 02 Dec 2026 15:00:00 GMT",
-      "first_discovered_at": "2026-12-05T01:45:55Z"
-    },
-    {
-      "item_id": "0856716c99289c37057cc49ce72c88fd65465cbc6db4fd626e773a028022fe55",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "AWS CodeDeploy agent now supports macOS",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/",
-      "published_at": "2026-12-02T08:00:00Z",
-      "updated_at": "2026-12-02T08:00:00Z",
-      "date_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "first_discovered_at": "2026-12-05T01:45:55Z"
+      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "published_at": "2026-12-04T21:43:00Z",
+      "updated_at": "2026-12-04T21:43:00Z",
+      "date_raw": "Fri, 04 Dec 2026 21:43:00 GMT",
+      "first_discovered_at": "2026-12-06T00:57:01Z"
     }
   ],
-  "recent_new_items": [
-    {
-      "item_id": "a5c58bff5012a34d5966f2502fcd8ae3f12c557056c08d7a3853143e0e5f8d6a",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "AWS Interconnect - last mile is now generally available with Megaport",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
-      "published_at": "2026-12-04T22:55:00Z",
-      "updated_at": "2026-12-04T22:55:00Z",
-      "date_raw": "Fri, 04 Dec 2026 22:55:00 GMT",
-      "first_discovered_at": "2026-12-05T01:45:55Z",
-      "event_type": "published",
-      "event_at": "2026-12-04T22:55:00Z"
-    }
-  ],
+  "recent_new_items": [],
   "recent_window_hours": 24
 }

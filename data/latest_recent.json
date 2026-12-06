@@ -1,19 +1,5 @@
 {
-  "run_at": "2026-12-05T01:45:55Z",
+  "run_at": "2026-12-06T00:57:01Z",
   "window_hours": 24,
-  "items": [
-    {
-      "item_id": "a5c58bff5012a34d5966f2502fcd8ae3f12c557056c08d7a3853143e0e5f8d6a",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "AWS Interconnect - last mile is now generally available with Megaport",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
-      "published_at": "2026-12-04T22:55:00Z",
-      "updated_at": "2026-12-04T22:55:00Z",
-      "date_raw": "Fri, 04 Dec 2026 22:55:00 GMT",
-      "first_discovered_at": "2026-12-05T01:45:55Z",
-      "event_type": "published",
-      "event_at": "2026-12-04T22:55:00Z"
-    }
-  ]
+  "items": []
 }

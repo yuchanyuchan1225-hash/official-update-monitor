@@ -5609,9 +5609,20 @@
       "updated_at": "2026-12-02T08:00:00Z",
       "date_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
       "first_discovered_at": "2026-12-05T01:45:55Z"
+    },
+    "9062bd24de0be40ef23bdf2c57e53ac8c044517db21b200282c8b18248f5c9d5": {
+      "item_id": "9062bd24de0be40ef23bdf2c57e53ac8c044517db21b200282c8b18248f5c9d5",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "published_at": "2026-12-04T21:43:00Z",
+      "updated_at": "2026-12-04T21:43:00Z",
+      "date_raw": "Fri, 04 Dec 2026 21:43:00 GMT",
+      "first_discovered_at": "2026-12-06T00:57:01Z"
     }
   },
-  "last_run_at": "2026-12-05T01:45:55Z",
+  "last_run_at": "2026-12-06T00:57:01Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
