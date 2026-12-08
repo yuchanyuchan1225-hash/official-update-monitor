@@ -5620,9 +5620,174 @@
       "updated_at": "2026-12-04T21:43:00Z",
       "date_raw": "Fri, 04 Dec 2026 21:43:00 GMT",
       "first_discovered_at": "2026-12-06T00:57:01Z"
+    },
+    "7d249b4b1125e86125d9c2edbddaef5d5fa4a8982577f71f7a1980ac47a27213": {
+      "item_id": "7d249b4b1125e86125d9c2edbddaef5d5fa4a8982577f71f7a1980ac47a27213",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+      "published_at": "2026-12-07T22:21:00Z",
+      "updated_at": "2026-12-07T22:21:00Z",
+      "date_raw": "Mon, 07 Dec 2026 22:21:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "8147b00d868ed2d43ae704c660b9fe62b3336db081d152c983985a638311f4db": {
+      "item_id": "8147b00d868ed2d43ae704c660b9fe62b3336db081d152c983985a638311f4db",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+      "published_at": "2026-12-07T20:00:00Z",
+      "updated_at": "2026-12-07T20:00:00Z",
+      "date_raw": "Mon, 07 Dec 2026 20:00:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "bfc798f9b8f25b27ba063703e4a3e8b4990f2264446c76af05a81935a2f278ad": {
+      "item_id": "bfc798f9b8f25b27ba063703e4a3e8b4990f2264446c76af05a81935a2f278ad",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Quick introduces usage datasets for organization-wide observability",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+      "published_at": "2026-12-07T19:00:00Z",
+      "updated_at": "2026-12-07T19:00:00Z",
+      "date_raw": "Mon, 07 Dec 2026 19:00:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "1d38436506fe717f7431b84654a50b552fb1a295ce3a3c583dd435ebe2fb0d9e": {
+      "item_id": "1d38436506fe717f7431b84654a50b552fb1a295ce3a3c583dd435ebe2fb0d9e",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS HealthOmics now supports up to 60K run parameters",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+      "published_at": "2026-12-07T17:34:00Z",
+      "updated_at": "2026-12-07T17:34:00Z",
+      "date_raw": "Mon, 07 Dec 2026 17:34:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "318ab13c9f91472746f98509364dbae6e5591f45757d3535844ca581573844b8": {
+      "item_id": "318ab13c9f91472746f98509364dbae6e5591f45757d3535844ca581573844b8",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS HealthOmics now supports runtime Nextflow configuration",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+      "published_at": "2026-12-07T17:30:00Z",
+      "updated_at": "2026-12-07T17:30:00Z",
+      "date_raw": "Mon, 07 Dec 2026 17:30:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "c29fa4a99e9f12508dac53ba97d10d9a933fc0ec5ef980f1af87c8208fe665fe": {
+      "item_id": "c29fa4a99e9f12508dac53ba97d10d9a933fc0ec5ef980f1af87c8208fe665fe",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+      "published_at": "2026-12-07T17:00:00Z",
+      "updated_at": "2026-12-07T17:00:00Z",
+      "date_raw": "Mon, 07 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "d49308b9d627591224cf53a6353cbb20555e23ed380c35b9f943e0c0d1b814cb": {
+      "item_id": "d49308b9d627591224cf53a6353cbb20555e23ed380c35b9f943e0c0d1b814cb",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Introducing the new Amazon Bedrock console",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+      "published_at": "2026-12-07T15:43:00Z",
+      "updated_at": "2026-12-07T15:43:00Z",
+      "date_raw": "Mon, 07 Dec 2026 15:43:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "89e3ac4f154e79e07543fbe9d0c0fb329d0cde937fb46d40a02130cb344cf3a2": {
+      "item_id": "89e3ac4f154e79e07543fbe9d0c0fb329d0cde937fb46d40a02130cb344cf3a2",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+      "published_at": "2026-12-07T15:11:00Z",
+      "updated_at": "2026-12-07T15:11:00Z",
+      "date_raw": "Mon, 07 Dec 2026 15:11:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "acd5870e5a23abc78bae1b04820b95998745c0f1b0367af3fbbc3c5fa1bb4beb": {
+      "item_id": "acd5870e5a23abc78bae1b04820b95998745c0f1b0367af3fbbc3c5fa1bb4beb",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+      "published_at": "2026-12-07T14:35:00Z",
+      "updated_at": "2026-12-07T14:35:00Z",
+      "date_raw": "Mon, 07 Dec 2026 14:35:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "6c57aaa1ae949fdcd44974ea78a3ebdde4665537d1ac4422bb15630d81ad28e8": {
+      "item_id": "6c57aaa1ae949fdcd44974ea78a3ebdde4665537d1ac4422bb15630d81ad28e8",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Connect Customer now supports multilingual conversational analytics",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
+      "published_at": "2026-12-07T08:00:00Z",
+      "updated_at": "2026-12-07T08:00:00Z",
+      "date_raw": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "bb79e7cd28c826de8839d4b8238bcbf343a0ac9e0a1e5b514450e3fb5556d30d": {
+      "item_id": "bb79e7cd28c826de8839d4b8238bcbf343a0ac9e0a1e5b514450e3fb5556d30d",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
+      "published_at": "2026-12-07T08:00:00Z",
+      "updated_at": "2026-12-07T08:00:00Z",
+      "date_raw": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "cbda8fe510a5daa5667aa1e6402ef1f5c683ea14e6d1e9c34157fd20fb79da01": {
+      "item_id": "cbda8fe510a5daa5667aa1e6402ef1f5c683ea14e6d1e9c34157fd20fb79da01",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
+      "published_at": "2026-12-07T08:00:00Z",
+      "updated_at": "2026-12-07T08:00:00Z",
+      "date_raw": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "d1a62810eb3d94d850a21f05e71bf70faca99027b3163873dade06919e49eeed": {
+      "item_id": "d1a62810eb3d94d850a21f05e71bf70faca99027b3163873dade06919e49eeed",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
+      "published_at": "2026-12-07T08:00:00Z",
+      "updated_at": "2026-12-07T08:00:00Z",
+      "date_raw": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "e5ba5f693eb2ad77bc2ba9267fbbdc950cf22e093a74143c5c2207f8fb32c974": {
+      "item_id": "e5ba5f693eb2ad77bc2ba9267fbbdc950cf22e093a74143c5c2207f8fb32c974",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
+      "published_at": "2026-12-07T08:00:00Z",
+      "updated_at": "2026-12-07T08:00:00Z",
+      "date_raw": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "dc35b4fc6e8ab7c5aec3764cd33b08c805937dd4f96cdaf0832201bde2612882": {
+      "item_id": "dc35b4fc6e8ab7c5aec3764cd33b08c805937dd4f96cdaf0832201bde2612882",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+      "published_at": "2026-12-07T08:00:00Z",
+      "updated_at": "2026-12-07T08:00:00Z",
+      "date_raw": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-08T06:25:50Z"
     }
   },
-  "last_run_at": "2026-12-07T01:10:40Z",
+  "last_run_at": "2026-12-08T06:25:50Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -5846,6 +6011,21 @@
     "1fae3909dbb565ff5e6b12855056a2eef1d1422e6a8a834bc5c8a1388a1c5bef": "2026-12-02T15:35:34Z",
     "c0cbfd7be314a61c266742ccc5a74a16779398e5c44ecab4350fb85af894e588": "2026-12-02T15:35:34Z",
     "f9bad13d1d5b6deb4407c4fc0d86edcd261ce35dfe9545b59b2e9508c5333764": "2026-12-02T15:35:34Z",
-    "7034c9fb2596d48a875a3dbeccd9a3d597999b4448e6db19809869bd679ed0dc": "2026-12-05T01:45:55Z"
+    "7034c9fb2596d48a875a3dbeccd9a3d597999b4448e6db19809869bd679ed0dc": "2026-12-05T01:45:55Z",
+    "a523e1a204cbf31ded05f5c1ef1195a15f63c59abda58371dd273a2cacab5273": "2026-12-08T06:25:50Z",
+    "d46cb1c13d6526f641e979fb4fc726de6f5dbd9391e9988fedab073e32e916f2": "2026-12-08T06:25:50Z",
+    "ba28fe02b3ae2a3e43c528d76917434f88a48ed4c768e7e9e535c23466fe3824": "2026-12-08T06:25:50Z",
+    "d08b32395997d121d42a41f4eb2149d46b5d4293010eceac2abb70c0f7e18631": "2026-12-08T06:25:50Z",
+    "fe59fc57f724f4fc1767b2c8198598209c5b0ce35aa6901d83044a4f70c512bb": "2026-12-08T06:25:50Z",
+    "b123f396b6e7888f4b3f5f6da32a036ab44696aa6055975fc077ceeedf371114": "2026-12-08T06:25:50Z",
+    "3a2fc0f33778eb41a8f971bd8299afa34724d873d597e76655cf0c6c805689d8": "2026-12-08T06:25:50Z",
+    "792d5a9f41065872c64e162b28c5b97e829b8b81847f35c346c9d187dec92cda": "2026-12-08T06:25:50Z",
+    "095411324700d49e67be706e9d7a004b1e49d89fc658f9bc571552bcca7914b3": "2026-12-08T06:25:50Z",
+    "e172c028ba757a7e377cc2a6af062a7e4b898c22aad2d7150b341576be981dde": "2026-12-08T06:25:50Z",
+    "a5eb4703d2e91e729c3e9d78493afde08b836f649fecc07bdc980c386adba311": "2026-12-08T06:25:50Z",
+    "c5914b504978c84ccb0a2594eaeea27b8c4de544305da7c885ce8db0ae158a2f": "2026-12-08T06:25:50Z",
+    "751ae407a43e93f73e1fefd9f524a9e44b0079cdcdb0d209af1a770a5d56626f": "2026-12-08T06:25:50Z",
+    "584822821c850f235507d93bfa87ffb467c3da5612657fbf515db5696b047aa1": "2026-12-08T06:25:50Z",
+    "44ed5a59d5903a88bc17ba99f2ea777cda70cd862e1e37f28eff646d054b92e9": "2026-12-08T06:25:50Z"
   }
 }
