@@ -5785,9 +5785,141 @@
       "updated_at": "2026-12-07T08:00:00Z",
       "date_raw": "Mon, 07 Dec 2026 08:00:00 GMT",
       "first_discovered_at": "2026-12-08T06:25:50Z"
+    },
+    "a3bdc168f10245a71fe4b5f0eb26d7c490b3c7ce0c29e3f1ec43f0f75db1baa5": {
+      "item_id": "a3bdc168f10245a71fe4b5f0eb26d7c490b3c7ce0c29e3f1ec43f0f75db1baa5",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+      "published_at": "2026-12-08T23:30:00Z",
+      "updated_at": "2026-12-08T23:30:00Z",
+      "date_raw": "Tue, 08 Dec 2026 23:30:00 GMT",
+      "first_discovered_at": "2026-12-09T04:05:57Z"
+    },
+    "1dae9412be26ba11d24bbd69e86803ace5a483814a2f65d8783328cf2be25ae7": {
+      "item_id": "1dae9412be26ba11d24bbd69e86803ace5a483814a2f65d8783328cf2be25ae7",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Account Resolution Center is now available in AWS Support",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
+      "published_at": "2026-12-08T23:00:00Z",
+      "updated_at": "2026-12-08T23:00:00Z",
+      "date_raw": "Tue, 08 Dec 2026 23:00:00 GMT",
+      "first_discovered_at": "2026-12-09T04:05:57Z"
+    },
+    "8dd7c45db7ebdb6afcb2de6c880cfeb4f1f6bdc6f5b2c18fa099f5884dd8945f": {
+      "item_id": "8dd7c45db7ebdb6afcb2de6c880cfeb4f1f6bdc6f5b2c18fa099f5884dd8945f",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
+      "published_at": "2026-12-08T23:00:00Z",
+      "updated_at": "2026-12-08T23:00:00Z",
+      "date_raw": "Tue, 08 Dec 2026 23:00:00 GMT",
+      "first_discovered_at": "2026-12-09T04:05:57Z"
+    },
+    "002a2f7fdc309f3ff2771c68f39a7cbb144f581cdba2174b28d71539f0990ee9": {
+      "item_id": "002a2f7fdc309f3ff2771c68f39a7cbb144f581cdba2174b28d71539f0990ee9",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+      "published_at": "2026-12-08T22:43:00Z",
+      "updated_at": "2026-12-08T22:43:00Z",
+      "date_raw": "Tue, 08 Dec 2026 22:43:00 GMT",
+      "first_discovered_at": "2026-12-09T04:05:57Z"
+    },
+    "c92c5b0ff7af90dcb50589ceb5529e38fb64f75425557020d2549d190587f379": {
+      "item_id": "c92c5b0ff7af90dcb50589ceb5529e38fb64f75425557020d2549d190587f379",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Connect Customer supports information extraction for customer emails",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+      "published_at": "2026-12-08T20:15:00Z",
+      "updated_at": "2026-12-08T20:15:00Z",
+      "date_raw": "Tue, 08 Dec 2026 20:15:00 GMT",
+      "first_discovered_at": "2026-12-09T04:05:57Z"
+    },
+    "377033aad0670ba33d80fb6e60bff3484ee1a79bc1d875bb3aa80a7e4f69f207": {
+      "item_id": "377033aad0670ba33d80fb6e60bff3484ee1a79bc1d875bb3aa80a7e4f69f207",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+      "published_at": "2026-12-08T17:00:00Z",
+      "updated_at": "2026-12-08T17:00:00Z",
+      "date_raw": "Tue, 08 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-09T04:05:57Z"
+    },
+    "0c19c1ad44476fbd6d4a20d32c93d17813a89b585fb25ab434487955c09e3885": {
+      "item_id": "0c19c1ad44476fbd6d4a20d32c93d17813a89b585fb25ab434487955c09e3885",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+      "published_at": "2026-12-08T17:00:00Z",
+      "updated_at": "2026-12-08T17:00:00Z",
+      "date_raw": "Tue, 08 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-09T04:05:57Z"
+    },
+    "9cd5560765fa062c639826d085dc135fb05f11691db5de1d5a9416fbce1911ff": {
+      "item_id": "9cd5560765fa062c639826d085dc135fb05f11691db5de1d5a9416fbce1911ff",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Direct Connect announces 100G expansion near Paris, France",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
+      "published_at": "2026-12-08T17:00:00Z",
+      "updated_at": "2026-12-08T17:00:00Z",
+      "date_raw": "Tue, 08 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-09T04:05:57Z"
+    },
+    "ab93ab6c11e75a334ced1686105eec1548ca0b975e12dd5aba407add9606d02b": {
+      "item_id": "ab93ab6c11e75a334ced1686105eec1548ca0b975e12dd5aba407add9606d02b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+      "published_at": "2026-12-08T08:00:00Z",
+      "updated_at": "2026-12-08T08:00:00Z",
+      "date_raw": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-09T04:05:57Z"
+    },
+    "cff3149d60765fadc808122e5fab76f1e739d9afd1ac50873d61b2d3ed5e24f0": {
+      "item_id": "cff3149d60765fadc808122e5fab76f1e739d9afd1ac50873d61b2d3ed5e24f0",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS HealthOmics now supports flexible accelerator selection",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+      "published_at": "2026-12-08T08:00:00Z",
+      "updated_at": "2026-12-08T08:00:00Z",
+      "date_raw": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-09T04:05:57Z"
+    },
+    "e9a6bd6a3dd8034cedfc439121d740a90f6d450fc5781b0a7d20f25e473f7431": {
+      "item_id": "e9a6bd6a3dd8034cedfc439121d740a90f6d450fc5781b0a7d20f25e473f7431",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+      "published_at": "2026-12-08T08:00:00Z",
+      "updated_at": "2026-12-08T08:00:00Z",
+      "date_raw": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-09T04:05:57Z"
+    },
+    "eb2bc925427a9a036642d668c673dbadda8e782848d216c570e3cac0320ffa61": {
+      "item_id": "eb2bc925427a9a036642d668c673dbadda8e782848d216c570e3cac0320ffa61",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/",
+      "published_at": "2026-12-08T08:00:00Z",
+      "updated_at": "2026-12-08T08:00:00Z",
+      "date_raw": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-09T04:05:57Z"
     }
   },
-  "last_run_at": "2026-12-08T06:25:50Z",
+  "last_run_at": "2026-12-09T04:05:57Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -6026,6 +6158,18 @@
     "c5914b504978c84ccb0a2594eaeea27b8c4de544305da7c885ce8db0ae158a2f": "2026-12-08T06:25:50Z",
     "751ae407a43e93f73e1fefd9f524a9e44b0079cdcdb0d209af1a770a5d56626f": "2026-12-08T06:25:50Z",
     "584822821c850f235507d93bfa87ffb467c3da5612657fbf515db5696b047aa1": "2026-12-08T06:25:50Z",
-    "44ed5a59d5903a88bc17ba99f2ea777cda70cd862e1e37f28eff646d054b92e9": "2026-12-08T06:25:50Z"
+    "44ed5a59d5903a88bc17ba99f2ea777cda70cd862e1e37f28eff646d054b92e9": "2026-12-08T06:25:50Z",
+    "fcfd319a381e5cdfe751ae7143f0603c3f0ea7e681c2a3a75c450d25f8b5c3be": "2026-12-09T04:05:57Z",
+    "2b33b3fc1849907175ee6ff68e2e2e1f7b330bb40bcd0f8d6260313651b7e05b": "2026-12-09T04:05:57Z",
+    "2d33645a54259a1bcd6fb3cae1a252376ba4b77f9dcb79b36bd320c7d58af533": "2026-12-09T04:05:57Z",
+    "7e1a48b5ce25a7cba984084662025d48c7928fa2efd3ae1a1c5b8abb5632aa09": "2026-12-09T04:05:57Z",
+    "1d0b05e34e6bbf92f9a5495582aaa3c653f897ada85b1ed1afd359e5064111bc": "2026-12-09T04:05:57Z",
+    "8da03ba324048d9a3164998ee30a555a6b74304610df57f29c50c7f5e06958f6": "2026-12-09T04:05:57Z",
+    "5b34e179e9a0c22af60acfc6423ffa6eb20a5115d9b5acbf1ca6a5055715d4af": "2026-12-09T04:05:57Z",
+    "1a1c746ea2adfde6b8c0eb0ba4fcff3fd3b3b58cc0b222247fc5b276954f7ef7": "2026-12-09T04:05:57Z",
+    "af9cb7af36d1b7519aa0048ead44b154cdddb3ba4e1c22fc6c90dfd3687da90e": "2026-12-09T04:05:57Z",
+    "e9775127cd4984cea81590ab813a42040dd3e5da9f1b9b6570f324f33c495c4a": "2026-12-09T04:05:57Z",
+    "ffe232417d52c6fc004948342509df4f477860953302f59e1bfb4d9215529693": "2026-12-09T04:05:57Z",
+    "2e2e121e86e0cc45985aa4617014beeb34fad64371390858448723c0b50fd801": "2026-12-09T04:05:57Z"
   }
 }
