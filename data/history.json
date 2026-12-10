@@ -5917,9 +5917,97 @@
       "updated_at": "2026-12-08T08:00:00Z",
       "date_raw": "Tue, 08 Dec 2026 08:00:00 GMT",
       "first_discovered_at": "2026-12-09T04:05:57Z"
+    },
+    "60c77ea0f425b40e8c94d06bca9e87bfd4caf2a8f71ddf53067d93b1bf946f6a": {
+      "item_id": "60c77ea0f425b40e8c94d06bca9e87bfd4caf2a8f71ddf53067d93b1bf946f6a",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "You can now talk with AWS Quick (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
+      "published_at": "2026-12-09T18:44:00Z",
+      "updated_at": "2026-12-09T18:44:00Z",
+      "date_raw": "Wed, 09 Dec 2026 18:44:00 GMT",
+      "first_discovered_at": "2026-12-10T08:16:01Z"
+    },
+    "db3369cc7ea103b2d4c32e862a7a0b2602c7da2a2ca2e777206cdf543c486fa4": {
+      "item_id": "db3369cc7ea103b2d4c32e862a7a0b2602c7da2a2ca2e777206cdf543c486fa4",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+      "published_at": "2026-12-09T18:06:00Z",
+      "updated_at": "2026-12-09T18:06:00Z",
+      "date_raw": "Wed, 09 Dec 2026 18:06:00 GMT",
+      "first_discovered_at": "2026-12-10T08:16:01Z"
+    },
+    "b32d94a0ff41890f6f63727b471ddf5693acd420afd8df96e2e260c705b03a1e": {
+      "item_id": "b32d94a0ff41890f6f63727b471ddf5693acd420afd8df96e2e260c705b03a1e",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Transform now validates modernized .NET applications (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+      "published_at": "2026-12-09T17:00:00Z",
+      "updated_at": "2026-12-09T17:00:00Z",
+      "date_raw": "Wed, 09 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-10T08:16:01Z"
+    },
+    "9aa73ab29cfba50d59311c4ba7d52e25c3220529a93ed1752c02adadcf540a84": {
+      "item_id": "9aa73ab29cfba50d59311c4ba7d52e25c3220529a93ed1752c02adadcf540a84",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+      "published_at": "2026-12-09T08:00:00Z",
+      "updated_at": "2026-12-09T08:00:00Z",
+      "date_raw": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-10T08:16:01Z"
+    },
+    "968a2b400c38b50d938ff03f20ba55e102baa5cdf0d88cb475cbb2cd0bfc3703": {
+      "item_id": "968a2b400c38b50d938ff03f20ba55e102baa5cdf0d88cb475cbb2cd0bfc3703",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+      "published_at": "2026-12-09T08:00:00Z",
+      "updated_at": "2026-12-09T08:00:00Z",
+      "date_raw": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-10T08:16:01Z"
+    },
+    "c91ef1e3aada6cc5c5709e15272d077141ec21c049d466e7c99413ada151811a": {
+      "item_id": "c91ef1e3aada6cc5c5709e15272d077141ec21c049d466e7c99413ada151811a",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
+      "published_at": "2026-12-09T08:00:00Z",
+      "updated_at": "2026-12-09T08:00:00Z",
+      "date_raw": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-10T08:16:01Z"
+    },
+    "59aa1fc2249f1a2c28b602f44dea13de1c4c27261886e29801111522c79fab1c": {
+      "item_id": "59aa1fc2249f1a2c28b602f44dea13de1c4c27261886e29801111522c79fab1c",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+      "published_at": "2026-12-09T08:00:00Z",
+      "updated_at": "2026-12-09T08:00:00Z",
+      "date_raw": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-10T08:16:01Z"
+    },
+    "bd3745cd959d2c81da9de5745869b3edd8aa229394daa49ae4b36dba261f0cbc": {
+      "item_id": "bd3745cd959d2c81da9de5745869b3edd8aa229394daa49ae4b36dba261f0cbc",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon ECS now provides Quick Search in the AWS Management Console",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
+      "published_at": "2026-12-08T21:40:00Z",
+      "updated_at": "2026-12-08T21:40:00Z",
+      "date_raw": "Tue, 08 Dec 2026 21:40:00 GMT",
+      "first_discovered_at": "2026-12-10T08:16:01Z"
     }
   },
-  "last_run_at": "2026-12-09T04:05:57Z",
+  "last_run_at": "2026-12-10T08:16:01Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -6170,6 +6258,9 @@
     "af9cb7af36d1b7519aa0048ead44b154cdddb3ba4e1c22fc6c90dfd3687da90e": "2026-12-09T04:05:57Z",
     "e9775127cd4984cea81590ab813a42040dd3e5da9f1b9b6570f324f33c495c4a": "2026-12-09T04:05:57Z",
     "ffe232417d52c6fc004948342509df4f477860953302f59e1bfb4d9215529693": "2026-12-09T04:05:57Z",
-    "2e2e121e86e0cc45985aa4617014beeb34fad64371390858448723c0b50fd801": "2026-12-09T04:05:57Z"
+    "2e2e121e86e0cc45985aa4617014beeb34fad64371390858448723c0b50fd801": "2026-12-09T04:05:57Z",
+    "9fba688e1c6a87f2da77999104c9691f2c56c4994137e884e550d0b9e9ecca43": "2026-12-10T08:16:01Z",
+    "2c55381334200d7f56183c548be3d38ab5a584a698103ca3838d2566d96215e7": "2026-12-10T08:16:01Z",
+    "1542a5e7eef61b0d41299aaaff76665a0e9e756beb9ee3d59b3695a2aa374ebb": "2026-12-10T08:16:01Z"
   }
 }
