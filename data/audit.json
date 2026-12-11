@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-10T08:16:01Z",
+  "run_at": "2026-12-11T09:42:49Z",
   "sources": [
     {
-      "run_at": "2026-12-10T08:16:01Z",
+      "run_at": "2026-12-11T09:42:49Z",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
       "source_url": "https://aws.amazon.com/new/feed/",
@@ -12,12 +12,12 @@
       "final_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "content_type": "application/rss+xml",
       "items_parsed": 100,
-      "new_items": 8,
-      "recent_new_items": 3,
+      "new_items": 11,
+      "recent_new_items": 6,
       "error": null
     },
     {
-      "run_at": "2026-12-10T08:16:01Z",
+      "run_at": "2026-12-11T09:42:49Z",
       "source_id": "azure_updates",
       "vendor": "Azure",
       "source_url": "https://azure.microsoft.com/en-us/updates/",
@@ -32,7 +32,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-10T08:16:01Z",
+      "run_at": "2026-12-11T09:42:49Z",
       "source_id": "meta_marketing_api",
       "vendor": "Meta Marketing API",
       "source_url": "https://developers.facebook.com/docs/graph-api/changelog/versions/?locale=en_US",
@@ -47,7 +47,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-10T08:16:01Z",
+      "run_at": "2026-12-11T09:42:49Z",
       "source_id": "salesforce_release_notes",
       "vendor": "Salesforce",
       "source_url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_change_log.htm&language=en_US&type=5",
@@ -62,7 +62,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-10T08:16:01Z",
+      "run_at": "2026-12-11T09:42:49Z",
       "source_id": "hubspot_product_blog",
       "vendor": "HubSpot",
       "source_url": "https://product.hubspot.com/blog/rss.xml",
@@ -77,7 +77,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-10T08:16:01Z",
+      "run_at": "2026-12-11T09:42:49Z",
       "source_id": "adobe_experience_cloud",
       "vendor": "Adobe Experience Cloud",
       "source_url": "https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current",
@@ -92,7 +92,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-10T08:16:01Z",
+      "run_at": "2026-12-11T09:42:49Z",
       "source_id": "braze_releases",
       "vendor": "Braze",
       "source_url": "https://www.braze.com/docs/releases",
@@ -107,7 +107,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-10T08:16:01Z",
+      "run_at": "2026-12-11T09:42:49Z",
       "source_id": "dotdigital_personalization",
       "vendor": "Dotdigital",
       "source_url": "https://personalization.help.dotdigital.com/en/articles/18226397-4-november-2026-personalization-release-notes",
@@ -124,133 +124,205 @@
   ],
   "new_items": [
     {
-      "item_id": "60c77ea0f425b40e8c94d06bca9e87bfd4caf2a8f71ddf53067d93b1bf946f6a",
+      "item_id": "a91a69e48f71543718169ccd7170111f17ce7e0ea57e87781d6c6d05f863783b",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "You can now talk with AWS Quick (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
-      "published_at": "2026-12-09T18:44:00Z",
-      "updated_at": "2026-12-09T18:44:00Z",
-      "date_raw": "Wed, 09 Dec 2026 18:44:00 GMT",
-      "first_discovered_at": "2026-12-10T08:16:01Z"
+      "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+      "published_at": "2026-12-10T21:22:00Z",
+      "updated_at": "2026-12-10T21:22:00Z",
+      "date_raw": "Thu, 10 Dec 2026 21:22:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
     },
     {
-      "item_id": "db3369cc7ea103b2d4c32e862a7a0b2602c7da2a2ca2e777206cdf543c486fa4",
+      "item_id": "a0e3fd3bddab1c717769e96f4a4e0c8c72f16a067c59d0f4a590365461623b04",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
-      "published_at": "2026-12-09T18:06:00Z",
-      "updated_at": "2026-12-09T18:06:00Z",
-      "date_raw": "Wed, 09 Dec 2026 18:06:00 GMT",
-      "first_discovered_at": "2026-12-10T08:16:01Z"
+      "title": "AWS Quick is now available in the South America (São Paulo) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+      "published_at": "2026-12-10T19:57:00Z",
+      "updated_at": "2026-12-10T19:57:00Z",
+      "date_raw": "Thu, 10 Dec 2026 19:57:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
     },
     {
-      "item_id": "b32d94a0ff41890f6f63727b471ddf5693acd420afd8df96e2e260c705b03a1e",
+      "item_id": "1f49d540033189f7f1352a6c67230f7bcdcff7cebeae2c50de7917913954d292",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "AWS Transform now validates modernized .NET applications (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
-      "published_at": "2026-12-09T17:00:00Z",
-      "updated_at": "2026-12-09T17:00:00Z",
-      "date_raw": "Wed, 09 Dec 2026 17:00:00 GMT",
-      "first_discovered_at": "2026-12-10T08:16:01Z"
+      "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+      "published_at": "2026-12-10T19:52:00Z",
+      "updated_at": "2026-12-10T19:52:00Z",
+      "date_raw": "Thu, 10 Dec 2026 19:52:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
     },
     {
-      "item_id": "9aa73ab29cfba50d59311c4ba7d52e25c3220529a93ed1752c02adadcf540a84",
+      "item_id": "0536819e7fbe116de5589af9f608d8ed187c2f9050bf413646ce8927d06ac929",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
-      "published_at": "2026-12-09T08:00:00Z",
-      "updated_at": "2026-12-09T08:00:00Z",
-      "date_raw": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "first_discovered_at": "2026-12-10T08:16:01Z"
+      "title": "AWS Quick is now available in the Europe (Paris) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
+      "published_at": "2026-12-10T19:46:00Z",
+      "updated_at": "2026-12-10T19:46:00Z",
+      "date_raw": "Thu, 10 Dec 2026 19:46:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
     },
     {
-      "item_id": "968a2b400c38b50d938ff03f20ba55e102baa5cdf0d88cb475cbb2cd0bfc3703",
+      "item_id": "5cf37538f064d8aa33ccdddaa18ecca68e6b527f95ddba6a7fe5492c17cf7812",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "AWS Direct Connect announces maintenance signaling BGP communities",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
-      "published_at": "2026-12-09T08:00:00Z",
-      "updated_at": "2026-12-09T08:00:00Z",
-      "date_raw": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "first_discovered_at": "2026-12-10T08:16:01Z"
+      "title": "AWS Advanced Rust Driver Wrapper is generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+      "published_at": "2026-12-10T19:00:00Z",
+      "updated_at": "2026-12-10T19:00:00Z",
+      "date_raw": "Thu, 10 Dec 2026 19:00:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
     },
     {
-      "item_id": "c91ef1e3aada6cc5c5709e15272d077141ec21c049d466e7c99413ada151811a",
+      "item_id": "20e3580ba0f07f95ba82dd77f46f806cf175c4d9c6de92119595c1e2aefc6d14",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
-      "published_at": "2026-12-09T08:00:00Z",
-      "updated_at": "2026-12-09T08:00:00Z",
-      "date_raw": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "first_discovered_at": "2026-12-10T08:16:01Z"
+      "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+      "published_at": "2026-12-10T17:07:00Z",
+      "updated_at": "2026-12-10T17:07:00Z",
+      "date_raw": "Thu, 10 Dec 2026 17:07:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
     },
     {
-      "item_id": "59aa1fc2249f1a2c28b602f44dea13de1c4c27261886e29801111522c79fab1c",
+      "item_id": "139f4ee35ccdedbde6566ad8b53ba4962f81cd8f88a5d8aecf1f235372048fe1",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
-      "published_at": "2026-12-09T08:00:00Z",
-      "updated_at": "2026-12-09T08:00:00Z",
-      "date_raw": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "first_discovered_at": "2026-12-10T08:16:01Z"
+      "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+      "published_at": "2026-12-10T08:00:00Z",
+      "updated_at": "2026-12-10T08:00:00Z",
+      "date_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
     },
     {
-      "item_id": "bd3745cd959d2c81da9de5745869b3edd8aa229394daa49ae4b36dba261f0cbc",
+      "item_id": "7b41ee87886988f855a7978a6ed7b5d8b3a4960dd7fea57c9adfceb399cbd067",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon ECS now provides Quick Search in the AWS Management Console",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
-      "published_at": "2026-12-08T21:40:00Z",
-      "updated_at": "2026-12-08T21:40:00Z",
-      "date_raw": "Tue, 08 Dec 2026 21:40:00 GMT",
-      "first_discovered_at": "2026-12-10T08:16:01Z"
+      "title": "Amazon Aurora DSQL now supports point-in-time recovery",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+      "published_at": "2026-12-10T08:00:00Z",
+      "updated_at": "2026-12-10T08:00:00Z",
+      "date_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    {
+      "item_id": "c35d0f81937143cd5df6253a3948ed4b1d438af511281673e4cee08a28b78c35",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+      "published_at": "2026-12-10T08:00:00Z",
+      "updated_at": "2026-12-10T08:00:00Z",
+      "date_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    {
+      "item_id": "e15796e0e2e573f75584ffe046d01efd631bd6510b170e62b6f868472227863b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+      "published_at": "2026-12-10T08:00:00Z",
+      "updated_at": "2026-12-10T08:00:00Z",
+      "date_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    {
+      "item_id": "898101cf81ff9d263abebca384f30b01a9c5088376ab923d5a301798f325ece7",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
+      "published_at": "2026-12-10T05:30:00Z",
+      "updated_at": "2026-12-10T05:30:00Z",
+      "date_raw": "Thu, 10 Dec 2026 05:30:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
     }
   ],
   "recent_new_items": [
     {
-      "item_id": "60c77ea0f425b40e8c94d06bca9e87bfd4caf2a8f71ddf53067d93b1bf946f6a",
+      "item_id": "a91a69e48f71543718169ccd7170111f17ce7e0ea57e87781d6c6d05f863783b",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "You can now talk with AWS Quick (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
-      "published_at": "2026-12-09T18:44:00Z",
-      "updated_at": "2026-12-09T18:44:00Z",
-      "date_raw": "Wed, 09 Dec 2026 18:44:00 GMT",
-      "first_discovered_at": "2026-12-10T08:16:01Z",
+      "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+      "published_at": "2026-12-10T21:22:00Z",
+      "updated_at": "2026-12-10T21:22:00Z",
+      "date_raw": "Thu, 10 Dec 2026 21:22:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z",
       "event_type": "published",
-      "event_at": "2026-12-09T18:44:00Z"
+      "event_at": "2026-12-10T21:22:00Z"
     },
     {
-      "item_id": "db3369cc7ea103b2d4c32e862a7a0b2602c7da2a2ca2e777206cdf543c486fa4",
+      "item_id": "a0e3fd3bddab1c717769e96f4a4e0c8c72f16a067c59d0f4a590365461623b04",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
-      "published_at": "2026-12-09T18:06:00Z",
-      "updated_at": "2026-12-09T18:06:00Z",
-      "date_raw": "Wed, 09 Dec 2026 18:06:00 GMT",
-      "first_discovered_at": "2026-12-10T08:16:01Z",
+      "title": "AWS Quick is now available in the South America (São Paulo) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+      "published_at": "2026-12-10T19:57:00Z",
+      "updated_at": "2026-12-10T19:57:00Z",
+      "date_raw": "Thu, 10 Dec 2026 19:57:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z",
       "event_type": "published",
-      "event_at": "2026-12-09T18:06:00Z"
+      "event_at": "2026-12-10T19:57:00Z"
     },
     {
-      "item_id": "b32d94a0ff41890f6f63727b471ddf5693acd420afd8df96e2e260c705b03a1e",
+      "item_id": "1f49d540033189f7f1352a6c67230f7bcdcff7cebeae2c50de7917913954d292",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "AWS Transform now validates modernized .NET applications (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
-      "published_at": "2026-12-09T17:00:00Z",
-      "updated_at": "2026-12-09T17:00:00Z",
-      "date_raw": "Wed, 09 Dec 2026 17:00:00 GMT",
-      "first_discovered_at": "2026-12-10T08:16:01Z",
+      "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+      "published_at": "2026-12-10T19:52:00Z",
+      "updated_at": "2026-12-10T19:52:00Z",
+      "date_raw": "Thu, 10 Dec 2026 19:52:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z",
       "event_type": "published",
-      "event_at": "2026-12-09T17:00:00Z"
+      "event_at": "2026-12-10T19:52:00Z"
+    },
+    {
+      "item_id": "0536819e7fbe116de5589af9f608d8ed187c2f9050bf413646ce8927d06ac929",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Quick is now available in the Europe (Paris) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
+      "published_at": "2026-12-10T19:46:00Z",
+      "updated_at": "2026-12-10T19:46:00Z",
+      "date_raw": "Thu, 10 Dec 2026 19:46:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z",
+      "event_type": "published",
+      "event_at": "2026-12-10T19:46:00Z"
+    },
+    {
+      "item_id": "5cf37538f064d8aa33ccdddaa18ecca68e6b527f95ddba6a7fe5492c17cf7812",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Advanced Rust Driver Wrapper is generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+      "published_at": "2026-12-10T19:00:00Z",
+      "updated_at": "2026-12-10T19:00:00Z",
+      "date_raw": "Thu, 10 Dec 2026 19:00:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z",
+      "event_type": "published",
+      "event_at": "2026-12-10T19:00:00Z"
+    },
+    {
+      "item_id": "20e3580ba0f07f95ba82dd77f46f806cf175c4d9c6de92119595c1e2aefc6d14",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+      "published_at": "2026-12-10T17:07:00Z",
+      "updated_at": "2026-12-10T17:07:00Z",
+      "date_raw": "Thu, 10 Dec 2026 17:07:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z",
+      "event_type": "published",
+      "event_at": "2026-12-10T17:07:00Z"
     }
   ],
   "recent_window_hours": 24

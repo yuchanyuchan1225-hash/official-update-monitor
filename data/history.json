@@ -6005,9 +6005,130 @@
       "updated_at": "2026-12-08T21:40:00Z",
       "date_raw": "Tue, 08 Dec 2026 21:40:00 GMT",
       "first_discovered_at": "2026-12-10T08:16:01Z"
+    },
+    "a91a69e48f71543718169ccd7170111f17ce7e0ea57e87781d6c6d05f863783b": {
+      "item_id": "a91a69e48f71543718169ccd7170111f17ce7e0ea57e87781d6c6d05f863783b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+      "published_at": "2026-12-10T21:22:00Z",
+      "updated_at": "2026-12-10T21:22:00Z",
+      "date_raw": "Thu, 10 Dec 2026 21:22:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    "a0e3fd3bddab1c717769e96f4a4e0c8c72f16a067c59d0f4a590365461623b04": {
+      "item_id": "a0e3fd3bddab1c717769e96f4a4e0c8c72f16a067c59d0f4a590365461623b04",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Quick is now available in the South America (São Paulo) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+      "published_at": "2026-12-10T19:57:00Z",
+      "updated_at": "2026-12-10T19:57:00Z",
+      "date_raw": "Thu, 10 Dec 2026 19:57:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    "1f49d540033189f7f1352a6c67230f7bcdcff7cebeae2c50de7917913954d292": {
+      "item_id": "1f49d540033189f7f1352a6c67230f7bcdcff7cebeae2c50de7917913954d292",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+      "published_at": "2026-12-10T19:52:00Z",
+      "updated_at": "2026-12-10T19:52:00Z",
+      "date_raw": "Thu, 10 Dec 2026 19:52:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    "0536819e7fbe116de5589af9f608d8ed187c2f9050bf413646ce8927d06ac929": {
+      "item_id": "0536819e7fbe116de5589af9f608d8ed187c2f9050bf413646ce8927d06ac929",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Quick is now available in the Europe (Paris) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
+      "published_at": "2026-12-10T19:46:00Z",
+      "updated_at": "2026-12-10T19:46:00Z",
+      "date_raw": "Thu, 10 Dec 2026 19:46:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    "5cf37538f064d8aa33ccdddaa18ecca68e6b527f95ddba6a7fe5492c17cf7812": {
+      "item_id": "5cf37538f064d8aa33ccdddaa18ecca68e6b527f95ddba6a7fe5492c17cf7812",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Advanced Rust Driver Wrapper is generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+      "published_at": "2026-12-10T19:00:00Z",
+      "updated_at": "2026-12-10T19:00:00Z",
+      "date_raw": "Thu, 10 Dec 2026 19:00:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    "20e3580ba0f07f95ba82dd77f46f806cf175c4d9c6de92119595c1e2aefc6d14": {
+      "item_id": "20e3580ba0f07f95ba82dd77f46f806cf175c4d9c6de92119595c1e2aefc6d14",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+      "published_at": "2026-12-10T17:07:00Z",
+      "updated_at": "2026-12-10T17:07:00Z",
+      "date_raw": "Thu, 10 Dec 2026 17:07:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    "139f4ee35ccdedbde6566ad8b53ba4962f81cd8f88a5d8aecf1f235372048fe1": {
+      "item_id": "139f4ee35ccdedbde6566ad8b53ba4962f81cd8f88a5d8aecf1f235372048fe1",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+      "published_at": "2026-12-10T08:00:00Z",
+      "updated_at": "2026-12-10T08:00:00Z",
+      "date_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    "7b41ee87886988f855a7978a6ed7b5d8b3a4960dd7fea57c9adfceb399cbd067": {
+      "item_id": "7b41ee87886988f855a7978a6ed7b5d8b3a4960dd7fea57c9adfceb399cbd067",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Aurora DSQL now supports point-in-time recovery",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+      "published_at": "2026-12-10T08:00:00Z",
+      "updated_at": "2026-12-10T08:00:00Z",
+      "date_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    "c35d0f81937143cd5df6253a3948ed4b1d438af511281673e4cee08a28b78c35": {
+      "item_id": "c35d0f81937143cd5df6253a3948ed4b1d438af511281673e4cee08a28b78c35",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+      "published_at": "2026-12-10T08:00:00Z",
+      "updated_at": "2026-12-10T08:00:00Z",
+      "date_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    "e15796e0e2e573f75584ffe046d01efd631bd6510b170e62b6f868472227863b": {
+      "item_id": "e15796e0e2e573f75584ffe046d01efd631bd6510b170e62b6f868472227863b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+      "published_at": "2026-12-10T08:00:00Z",
+      "updated_at": "2026-12-10T08:00:00Z",
+      "date_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    "898101cf81ff9d263abebca384f30b01a9c5088376ab923d5a301798f325ece7": {
+      "item_id": "898101cf81ff9d263abebca384f30b01a9c5088376ab923d5a301798f325ece7",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
+      "published_at": "2026-12-10T05:30:00Z",
+      "updated_at": "2026-12-10T05:30:00Z",
+      "date_raw": "Thu, 10 Dec 2026 05:30:00 GMT",
+      "first_discovered_at": "2026-12-11T09:42:49Z"
     }
   },
-  "last_run_at": "2026-12-10T08:16:01Z",
+  "last_run_at": "2026-12-11T09:42:49Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -6261,6 +6382,12 @@
     "2e2e121e86e0cc45985aa4617014beeb34fad64371390858448723c0b50fd801": "2026-12-09T04:05:57Z",
     "9fba688e1c6a87f2da77999104c9691f2c56c4994137e884e550d0b9e9ecca43": "2026-12-10T08:16:01Z",
     "2c55381334200d7f56183c548be3d38ab5a584a698103ca3838d2566d96215e7": "2026-12-10T08:16:01Z",
-    "1542a5e7eef61b0d41299aaaff76665a0e9e756beb9ee3d59b3695a2aa374ebb": "2026-12-10T08:16:01Z"
+    "1542a5e7eef61b0d41299aaaff76665a0e9e756beb9ee3d59b3695a2aa374ebb": "2026-12-10T08:16:01Z",
+    "d8baebd72b87df1652873c3394033858438d32ad6aa8a9bd6698417720dbc2bf": "2026-12-11T09:42:49Z",
+    "d531275138adc43a57911c5a23ab3a160ac82cb3fe136637968f16f04f79a19e": "2026-12-11T09:42:49Z",
+    "9d38bda317cf29597c9d6d1ea3843c5f725591245356133ad126337f6a2aee68": "2026-12-11T09:42:49Z",
+    "21bc9a6d037f792f50a43ccd502609f58d62bcaaa959f03929ffe33926c920e5": "2026-12-11T09:42:49Z",
+    "ca2b3064d4099ed6c09c2c91620dd532bdbf082ad46ff61636aeb344bf309eb1": "2026-12-11T09:42:49Z",
+    "b9e7e9f4c259cafd20c324efa2f1a2d47d1ff9ca69f405346efdafd7a0f1a76e": "2026-12-11T09:42:49Z"
   }
 }
