@@ -6126,9 +6126,119 @@
       "updated_at": "2026-12-10T05:30:00Z",
       "date_raw": "Thu, 10 Dec 2026 05:30:00 GMT",
       "first_discovered_at": "2026-12-11T09:42:49Z"
+    },
+    "c91bb9b7548315b820ab35f32609d7ea35a6e387be8d6824a728dccab731f6db": {
+      "item_id": "c91bb9b7548315b820ab35f32609d7ea35a6e387be8d6824a728dccab731f6db",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+      "published_at": "2026-12-11T18:54:00Z",
+      "updated_at": "2026-12-11T18:54:00Z",
+      "date_raw": "Fri, 11 Dec 2026 18:54:00 GMT",
+      "first_discovered_at": "2026-12-12T10:06:30Z"
+    },
+    "5666d6d9d4254947ca3c10f637bf032f626acf8aaa0fbe353edefd988542ef96": {
+      "item_id": "5666d6d9d4254947ca3c10f637bf032f626acf8aaa0fbe353edefd988542ef96",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+      "published_at": "2026-12-11T16:56:00Z",
+      "updated_at": "2026-12-11T16:56:00Z",
+      "date_raw": "Fri, 11 Dec 2026 16:56:00 GMT",
+      "first_discovered_at": "2026-12-12T10:06:30Z"
+    },
+    "ce3c8811f0d588a1d5492f9698bca308aaf3740f4d3324691204309bf3d3ef2f": {
+      "item_id": "ce3c8811f0d588a1d5492f9698bca308aaf3740f4d3324691204309bf3d3ef2f",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+      "published_at": "2026-12-11T15:58:00Z",
+      "updated_at": "2026-12-11T15:58:00Z",
+      "date_raw": "Fri, 11 Dec 2026 15:58:00 GMT",
+      "first_discovered_at": "2026-12-12T10:06:30Z"
+    },
+    "c95f4e5c9da0ac8e12652c33854e5ad8da4062517d05e69f2942d8b28b156b26": {
+      "item_id": "c95f4e5c9da0ac8e12652c33854e5ad8da4062517d05e69f2942d8b28b156b26",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon S3 Vectors now supports server access logging",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+      "published_at": "2026-12-11T14:00:00Z",
+      "updated_at": "2026-12-11T14:00:00Z",
+      "date_raw": "Fri, 11 Dec 2026 14:00:00 GMT",
+      "first_discovered_at": "2026-12-12T10:06:30Z"
+    },
+    "0c78bdc9d977356d3ca8a7e9c8b24dac8474eb6e2a0eb092f5f22067a9f0d59e": {
+      "item_id": "0c78bdc9d977356d3ca8a7e9c8b24dac8474eb6e2a0eb092f5f22067a9f0d59e",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+      "published_at": "2026-12-11T08:00:00Z",
+      "updated_at": "2026-12-11T08:00:00Z",
+      "date_raw": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-12T10:06:30Z"
+    },
+    "2751b669432b22221bbdd7ace65b071490513523ce2e2f85a3ee30d94c9236e2": {
+      "item_id": "2751b669432b22221bbdd7ace65b071490513523ce2e2f85a3ee30d94c9236e2",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+      "published_at": "2026-12-11T08:00:00Z",
+      "updated_at": "2026-12-11T08:00:00Z",
+      "date_raw": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-12T10:06:30Z"
+    },
+    "4e16532b8b82238bf609f2542330672f0613b71746c561ad3a95b41a46dec851": {
+      "item_id": "4e16532b8b82238bf609f2542330672f0613b71746c561ad3a95b41a46dec851",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+      "published_at": "2026-12-11T08:00:00Z",
+      "updated_at": "2026-12-11T08:00:00Z",
+      "date_raw": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-12T10:06:30Z"
+    },
+    "831898ee1b0b9569af5ad7adc454c3a3674de21350a0132591a0b2975d525183": {
+      "item_id": "831898ee1b0b9569af5ad7adc454c3a3674de21350a0132591a0b2975d525183",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+      "published_at": "2026-12-10T15:07:00Z",
+      "updated_at": "2026-12-10T15:07:00Z",
+      "date_raw": "Thu, 10 Dec 2026 15:07:00 GMT",
+      "first_discovered_at": "2026-12-12T10:06:30Z"
+    },
+    "15304958087fccce0f9e4cf3d7a6698d5452fe74901bbe176abe071a11fa2838": {
+      "item_id": "15304958087fccce0f9e4cf3d7a6698d5452fe74901bbe176abe071a11fa2838",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS HealthOmics now supports G7 and G7e instances",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-g7-g7e-instances/",
+      "published_at": "2026-12-10T08:00:00Z",
+      "updated_at": "2026-12-10T08:00:00Z",
+      "date_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-12T10:06:30Z"
+    },
+    "a242bd4323db57d8bcd7f169a6682245d1e96fc8ecb7fda25cc5df743fd9f002": {
+      "item_id": "a242bd4323db57d8bcd7f169a6682245d1e96fc8ecb7fda25cc5df743fd9f002",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS CloudFormation now supports organization-wide private type sharing",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/",
+      "published_at": "2026-12-09T19:53:00Z",
+      "updated_at": "2026-12-09T19:53:00Z",
+      "date_raw": "Wed, 09 Dec 2026 19:53:00 GMT",
+      "first_discovered_at": "2026-12-12T10:06:30Z"
     }
   },
-  "last_run_at": "2026-12-11T09:42:49Z",
+  "last_run_at": "2026-12-12T10:06:30Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -6388,6 +6498,10 @@
     "9d38bda317cf29597c9d6d1ea3843c5f725591245356133ad126337f6a2aee68": "2026-12-11T09:42:49Z",
     "21bc9a6d037f792f50a43ccd502609f58d62bcaaa959f03929ffe33926c920e5": "2026-12-11T09:42:49Z",
     "ca2b3064d4099ed6c09c2c91620dd532bdbf082ad46ff61636aeb344bf309eb1": "2026-12-11T09:42:49Z",
-    "b9e7e9f4c259cafd20c324efa2f1a2d47d1ff9ca69f405346efdafd7a0f1a76e": "2026-12-11T09:42:49Z"
+    "b9e7e9f4c259cafd20c324efa2f1a2d47d1ff9ca69f405346efdafd7a0f1a76e": "2026-12-11T09:42:49Z",
+    "3448ddd5b338de9d3ff0cc9468a8ba614d09d32a03000bb4045443d2ece56bcb": "2026-12-12T10:06:30Z",
+    "f0ca5352a46e773adda3f658bd13a6190b57ecf834770375442cd93f4b3f23b6": "2026-12-12T10:06:30Z",
+    "b2bf2617c6ecb9caf2d717b061f61bddd74ed420f61964ab5f7936769fe4c62c": "2026-12-12T10:06:30Z",
+    "6584344d3940f313c798d2d47255810b34e88188e18ab1e9bcd4f5403b247d33": "2026-12-12T10:06:30Z"
   }
 }
