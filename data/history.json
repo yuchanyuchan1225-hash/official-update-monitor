@@ -6236,9 +6236,152 @@
       "updated_at": "2026-12-09T19:53:00Z",
       "date_raw": "Wed, 09 Dec 2026 19:53:00 GMT",
       "first_discovered_at": "2026-12-12T10:06:30Z"
+    },
+    "2663fcdc041358d1d1c51cd2f42477538c885242a506f46088d2576aa767ba63": {
+      "item_id": "2663fcdc041358d1d1c51cd2f42477538c885242a506f46088d2576aa767ba63",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+      "published_at": "2026-12-14T22:31:00Z",
+      "updated_at": "2026-12-14T22:31:00Z",
+      "date_raw": "Mon, 14 Dec 2026 22:31:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z"
+    },
+    "1845fb420b688060ae45fdd20c6b9107c68f33c263a623d1a06ad791fd7322e1": {
+      "item_id": "1845fb420b688060ae45fdd20c6b9107c68f33c263a623d1a06ad791fd7322e1",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+      "published_at": "2026-12-14T19:00:00Z",
+      "updated_at": "2026-12-14T19:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 19:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z"
+    },
+    "000a5203f7222ac0d93b17c8e075e5a590d6c01695c56d853bf178879e52e7e3": {
+      "item_id": "000a5203f7222ac0d93b17c8e075e5a590d6c01695c56d853bf178879e52e7e3",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+      "published_at": "2026-12-14T18:23:00Z",
+      "updated_at": "2026-12-14T18:23:00Z",
+      "date_raw": "Mon, 14 Dec 2026 18:23:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z"
+    },
+    "0b1ed76832dea76f3399c3bca76f04b10db821c86e2f0ceff8516b2f258228ae": {
+      "item_id": "0b1ed76832dea76f3399c3bca76f04b10db821c86e2f0ceff8516b2f258228ae",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+      "published_at": "2026-12-14T18:00:00Z",
+      "updated_at": "2026-12-14T18:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z"
+    },
+    "187fb92d7fcead043f8275c2d5e048db59965c4efa0442deab0b606da6ba695a": {
+      "item_id": "187fb92d7fcead043f8275c2d5e048db59965c4efa0442deab0b606da6ba695a",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+      "published_at": "2026-12-14T17:00:00Z",
+      "updated_at": "2026-12-14T17:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z"
+    },
+    "987d4efbaead320ad138e1460c881125fb2fa35a478b849a09386a5d098b1685": {
+      "item_id": "987d4efbaead320ad138e1460c881125fb2fa35a478b849a09386a5d098b1685",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS CodeBuild now supports Lambda MicroVM compute",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+      "published_at": "2026-12-14T16:10:00Z",
+      "updated_at": "2026-12-14T16:10:00Z",
+      "date_raw": "Mon, 14 Dec 2026 16:10:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z"
+    },
+    "480a6e004961e6cbb9d34bb6d26ca44186b847c4c5227f42846a810444afb814": {
+      "item_id": "480a6e004961e6cbb9d34bb6d26ca44186b847c4c5227f42846a810444afb814",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
+      "published_at": "2026-12-14T16:00:00Z",
+      "updated_at": "2026-12-14T16:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 16:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z"
+    },
+    "1406e7ba8109d00a1c73195833bc01d176f0d266d1122e4ff93d573f8575fbd6": {
+      "item_id": "1406e7ba8109d00a1c73195833bc01d176f0d266d1122e4ff93d573f8575fbd6",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+      "published_at": "2026-12-14T08:00:00Z",
+      "updated_at": "2026-12-14T08:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z"
+    },
+    "236918f6e6705e12cb20f0865eab5b7b24b8d78cbfd4c39bbcf8d5d6fae3dd68": {
+      "item_id": "236918f6e6705e12cb20f0865eab5b7b24b8d78cbfd4c39bbcf8d5d6fae3dd68",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+      "published_at": "2026-12-14T08:00:00Z",
+      "updated_at": "2026-12-14T08:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z"
+    },
+    "ea406f71e9f4655f0743ccb67268a196dc03accaedb32b2605b7b1b5391acbf1": {
+      "item_id": "ea406f71e9f4655f0743ccb67268a196dc03accaedb32b2605b7b1b5391acbf1",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
+      "published_at": "2026-12-14T08:00:00Z",
+      "updated_at": "2026-12-14T08:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z"
+    },
+    "8307033715d3de9ae0a600824378a1408eb8fb60b25f83bb6ea671ab5f05a8c8": {
+      "item_id": "8307033715d3de9ae0a600824378a1408eb8fb60b25f83bb6ea671ab5f05a8c8",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Network Firewall adds logical operators for container attribute filters",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
+      "published_at": "2026-12-14T08:00:00Z",
+      "updated_at": "2026-12-14T08:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z"
+    },
+    "b354573166662e477ebd98085da49c3519f11d8decab81c664501cedf42d1ee2": {
+      "item_id": "b354573166662e477ebd98085da49c3519f11d8decab81c664501cedf42d1ee2",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon S3 Express One Zone is now available in 6 additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/",
+      "published_at": "2026-12-14T08:00:00Z",
+      "updated_at": "2026-12-14T08:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z"
+    },
+    "6a5660507d0da77c8720e30860341f225f51720e073f4f1717e8dd7d5f436d2b": {
+      "item_id": "6a5660507d0da77c8720e30860341f225f51720e073f4f1717e8dd7d5f436d2b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Aurora DSQL now supports multi-Region clusters in three additional regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-three-regions/",
+      "published_at": "2026-12-14T08:00:00Z",
+      "updated_at": "2026-12-14T08:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z"
     }
   },
-  "last_run_at": "2026-12-14T08:35:11Z",
+  "last_run_at": "2026-12-15T14:39:26Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -6502,6 +6645,13 @@
     "3448ddd5b338de9d3ff0cc9468a8ba614d09d32a03000bb4045443d2ece56bcb": "2026-12-12T10:06:30Z",
     "f0ca5352a46e773adda3f658bd13a6190b57ecf834770375442cd93f4b3f23b6": "2026-12-12T10:06:30Z",
     "b2bf2617c6ecb9caf2d717b061f61bddd74ed420f61964ab5f7936769fe4c62c": "2026-12-12T10:06:30Z",
-    "6584344d3940f313c798d2d47255810b34e88188e18ab1e9bcd4f5403b247d33": "2026-12-12T10:06:30Z"
+    "6584344d3940f313c798d2d47255810b34e88188e18ab1e9bcd4f5403b247d33": "2026-12-12T10:06:30Z",
+    "c14cdd4495d5293345889f9f550042d664759daecd320c97fc875e125899c887": "2026-12-15T14:39:26Z",
+    "cb4c00192343d5095403716a0deb6c0256e611eec5eac1e569183fbefa41c499": "2026-12-15T14:39:26Z",
+    "d10e07f476de711c011227400b4e94d56f13cd8134428431f566a028e6e107aa": "2026-12-15T14:39:26Z",
+    "6cd3afd3f503ea2a36664bd10e06e0433626f6163bc2aa73b78d0fb1717fd76a": "2026-12-15T14:39:26Z",
+    "838835cf5babc8bd09d28ec129ed1045b38f7c83c662cca54197191b0a3ab1b3": "2026-12-15T14:39:26Z",
+    "89b51f7177b80bc99d3dee2e23f17fd6c20ce9bf1f2f000f8bd8c31b96076db2": "2026-12-15T14:39:26Z",
+    "6a0aa0403830601621754ec8af7513c80e7bdef5a7600b2f3697f3e473076c3f": "2026-12-15T14:39:26Z"
   }
 }

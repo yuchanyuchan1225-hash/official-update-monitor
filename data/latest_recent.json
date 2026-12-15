@@ -1,5 +1,97 @@
 {
-  "run_at": "2026-12-14T08:35:11Z",
+  "run_at": "2026-12-15T14:39:26Z",
   "window_hours": 24,
-  "items": []
+  "items": [
+    {
+      "item_id": "2663fcdc041358d1d1c51cd2f42477538c885242a506f46088d2576aa767ba63",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+      "published_at": "2026-12-14T22:31:00Z",
+      "updated_at": "2026-12-14T22:31:00Z",
+      "date_raw": "Mon, 14 Dec 2026 22:31:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z",
+      "event_type": "published",
+      "event_at": "2026-12-14T22:31:00Z"
+    },
+    {
+      "item_id": "1845fb420b688060ae45fdd20c6b9107c68f33c263a623d1a06ad791fd7322e1",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+      "published_at": "2026-12-14T19:00:00Z",
+      "updated_at": "2026-12-14T19:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 19:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z",
+      "event_type": "published",
+      "event_at": "2026-12-14T19:00:00Z"
+    },
+    {
+      "item_id": "000a5203f7222ac0d93b17c8e075e5a590d6c01695c56d853bf178879e52e7e3",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+      "published_at": "2026-12-14T18:23:00Z",
+      "updated_at": "2026-12-14T18:23:00Z",
+      "date_raw": "Mon, 14 Dec 2026 18:23:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z",
+      "event_type": "published",
+      "event_at": "2026-12-14T18:23:00Z"
+    },
+    {
+      "item_id": "0b1ed76832dea76f3399c3bca76f04b10db821c86e2f0ceff8516b2f258228ae",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+      "published_at": "2026-12-14T18:00:00Z",
+      "updated_at": "2026-12-14T18:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z",
+      "event_type": "published",
+      "event_at": "2026-12-14T18:00:00Z"
+    },
+    {
+      "item_id": "187fb92d7fcead043f8275c2d5e048db59965c4efa0442deab0b606da6ba695a",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+      "published_at": "2026-12-14T17:00:00Z",
+      "updated_at": "2026-12-14T17:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z",
+      "event_type": "published",
+      "event_at": "2026-12-14T17:00:00Z"
+    },
+    {
+      "item_id": "987d4efbaead320ad138e1460c881125fb2fa35a478b849a09386a5d098b1685",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS CodeBuild now supports Lambda MicroVM compute",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+      "published_at": "2026-12-14T16:10:00Z",
+      "updated_at": "2026-12-14T16:10:00Z",
+      "date_raw": "Mon, 14 Dec 2026 16:10:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z",
+      "event_type": "published",
+      "event_at": "2026-12-14T16:10:00Z"
+    },
+    {
+      "item_id": "480a6e004961e6cbb9d34bb6d26ca44186b847c4c5227f42846a810444afb814",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
+      "published_at": "2026-12-14T16:00:00Z",
+      "updated_at": "2026-12-14T16:00:00Z",
+      "date_raw": "Mon, 14 Dec 2026 16:00:00 GMT",
+      "first_discovered_at": "2026-12-15T14:39:26Z",
+      "event_type": "published",
+      "event_at": "2026-12-14T16:00:00Z"
+    }
+  ]
 }
