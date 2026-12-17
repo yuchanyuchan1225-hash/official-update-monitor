@@ -1216,7 +1216,7 @@
       "vendor": "Adobe Experience Cloud",
       "title": "Central Release Notes | Adobe CX Enterprise",
       "url": "https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current",
-      "published_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-02-18T00:00:00Z",
       "updated_at": "2026-12-01T00:00:00Z",
       "date_raw": "2026-12-01",
       "first_discovered_at": "2026-11-18T01:32:59Z"
@@ -6632,9 +6632,141 @@
       "updated_at": "2026-12-07T08:00:00Z",
       "date_raw": "Mon, 07 Dec 2026 08:00:00 GMT",
       "first_discovered_at": "2026-12-16T08:55:22Z"
+    },
+    "f1c34a2358be3da6ca67e7113fbe23fc19a18f28d480c8376af32f0053036df3": {
+      "item_id": "f1c34a2358be3da6ca67e7113fbe23fc19a18f28d480c8376af32f0053036df3",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+      "published_at": "2026-12-16T23:00:00Z",
+      "updated_at": "2026-12-16T23:00:00Z",
+      "date_raw": "Wed, 16 Dec 2026 23:00:00 GMT",
+      "first_discovered_at": "2026-12-17T00:54:46Z"
+    },
+    "7d05aa2eab70e0858b4e02786f36f74f15994d1b03a08fcf4d2ae79bbd849a22": {
+      "item_id": "7d05aa2eab70e0858b4e02786f36f74f15994d1b03a08fcf4d2ae79bbd849a22",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Aurora DSQL now supports savepoints",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+      "published_at": "2026-12-16T21:55:00Z",
+      "updated_at": "2026-12-16T21:55:00Z",
+      "date_raw": "Wed, 16 Dec 2026 21:55:00 GMT",
+      "first_discovered_at": "2026-12-17T00:54:46Z"
+    },
+    "af86acc0ff894cd19a3b9a5a904a4c4c67262aaccc4d0fabeb0cc00c1cbc0a5a": {
+      "item_id": "af86acc0ff894cd19a3b9a5a904a4c4c67262aaccc4d0fabeb0cc00c1cbc0a5a",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
+      "published_at": "2026-12-16T19:58:00Z",
+      "updated_at": "2026-12-16T19:58:00Z",
+      "date_raw": "Wed, 16 Dec 2026 19:58:00 GMT",
+      "first_discovered_at": "2026-12-17T00:54:46Z"
+    },
+    "6a45c55cc5e132ca492fc68fccbc0117146909aceae9de2d29ee628faf4c788d": {
+      "item_id": "6a45c55cc5e132ca492fc68fccbc0117146909aceae9de2d29ee628faf4c788d",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+      "published_at": "2026-12-16T17:58:00Z",
+      "updated_at": "2026-12-16T17:58:00Z",
+      "date_raw": "Wed, 16 Dec 2026 17:58:00 GMT",
+      "first_discovered_at": "2026-12-17T00:54:46Z"
+    },
+    "62c883bd48fe71f7f2f82e5b9f0d05e3877b8e37b77751ce626c27453533dbd1": {
+      "item_id": "62c883bd48fe71f7f2f82e5b9f0d05e3877b8e37b77751ce626c27453533dbd1",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+      "published_at": "2026-12-16T17:13:00Z",
+      "updated_at": "2026-12-16T17:13:00Z",
+      "date_raw": "Wed, 16 Dec 2026 17:13:00 GMT",
+      "first_discovered_at": "2026-12-17T00:54:46Z"
+    },
+    "7bd6898bf9641c356df6d0c9689ef08fbf706bf9f067ea409d626e16ebd58c3c": {
+      "item_id": "7bd6898bf9641c356df6d0c9689ef08fbf706bf9f067ea409d626e16ebd58c3c",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
+      "published_at": "2026-12-16T17:00:00Z",
+      "updated_at": "2026-12-16T17:00:00Z",
+      "date_raw": "Wed, 16 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-17T00:54:46Z"
+    },
+    "6bece1a290951008b136fa893044c3a11600afaaaefdf2754230a52fbb9c5988": {
+      "item_id": "6bece1a290951008b136fa893044c3a11600afaaaefdf2754230a52fbb9c5988",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon ElastiCache now supports Valkey 9.2",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
+      "published_at": "2026-12-16T17:00:00Z",
+      "updated_at": "2026-12-16T17:00:00Z",
+      "date_raw": "Wed, 16 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-17T00:54:46Z"
+    },
+    "d2b375466e0830ea7cf79848386f0443ceffba968ac64230c5001ac5d094d113": {
+      "item_id": "d2b375466e0830ea7cf79848386f0443ceffba968ac64230c5001ac5d094d113",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+      "published_at": "2026-12-16T15:00:00Z",
+      "updated_at": "2026-12-16T15:00:00Z",
+      "date_raw": "Wed, 16 Dec 2026 15:00:00 GMT",
+      "first_discovered_at": "2026-12-17T00:54:46Z"
+    },
+    "a02e92c0d893055cc6996f18b8ffc9e43af800fd7e9fe787bc6ce82de4deb65b": {
+      "item_id": "a02e92c0d893055cc6996f18b8ffc9e43af800fd7e9fe787bc6ce82de4deb65b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Security Hub now includes core capabilities at no additional charge",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+      "published_at": "2026-12-16T14:00:00Z",
+      "updated_at": "2026-12-16T14:00:00Z",
+      "date_raw": "Wed, 16 Dec 2026 14:00:00 GMT",
+      "first_discovered_at": "2026-12-17T00:54:46Z"
+    },
+    "7142aa43d6a644c47bd83bc0e9a7885b9da5604be47dfd1404c4fe4ed5f54d01": {
+      "item_id": "7142aa43d6a644c47bd83bc0e9a7885b9da5604be47dfd1404c4fe4ed5f54d01",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS IAM Identity Center now supports multiple external identity providers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+      "published_at": "2026-12-16T08:00:00Z",
+      "updated_at": "2026-12-16T08:00:00Z",
+      "date_raw": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-17T00:54:46Z"
+    },
+    "667f9008196926a4e7f5758b3ae02244bf7abb88fa6a9e01f9b97d9abcf11cdf": {
+      "item_id": "667f9008196926a4e7f5758b3ae02244bf7abb88fa6a9e01f9b97d9abcf11cdf",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+      "published_at": "2026-12-16T05:01:00Z",
+      "updated_at": "2026-12-16T05:01:00Z",
+      "date_raw": "Wed, 16 Dec 2026 05:01:00 GMT",
+      "first_discovered_at": "2026-12-17T00:54:46Z"
+    },
+    "2abedabc79d4ece6b07317e7a464ebd8dfbbe8dfdb196d4c37bbb0c15134a98e": {
+      "item_id": "2abedabc79d4ece6b07317e7a464ebd8dfbbe8dfdb196d4c37bbb0c15134a98e",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+      "published_at": "2026-12-15T18:52:00Z",
+      "updated_at": "2026-12-15T18:52:00Z",
+      "date_raw": "Tue, 15 Dec 2026 18:52:00 GMT",
+      "first_discovered_at": "2026-12-17T00:54:46Z"
     }
   },
-  "last_run_at": "2026-12-16T08:55:22Z",
+  "last_run_at": "2026-12-17T00:54:46Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -6913,6 +7045,17 @@
     "a9868ff8cc34472fcbe594f83b3a60dc0ca8b093bc79198a2155b1c0ec5f5b30": "2026-12-16T08:55:22Z",
     "b01699e063a235364d910d83b3c899b780c3cc0b71dc1777b42cf7c9e575e1b7": "2026-12-16T08:55:22Z",
     "fc1f654c6da3d2b6f3d248a4a76a8dd45d115f28b777631215ad7107d9fc131c": "2026-12-16T08:55:22Z",
-    "b40ac894a8b289628baece3c2e2a699934da1d7289974e3e823a798ddf3f10c2": "2026-12-16T08:55:22Z"
+    "b40ac894a8b289628baece3c2e2a699934da1d7289974e3e823a798ddf3f10c2": "2026-12-16T08:55:22Z",
+    "56462f5f2862febe27fa2b8ff2750d016c92e24563fd4da92bb8a3d1997be2fa": "2026-12-17T00:54:46Z",
+    "e6169e99e350e70e269d6ef2bc580eb09829647ad6c518d0d1e3f93b83bd8e58": "2026-12-17T00:54:46Z",
+    "38e1a33853fe8687643bbbb1b7faa14bd34b7905abb3dc4d651e5b6964341c52": "2026-12-17T00:54:46Z",
+    "ae8e97250c2b6633e44ba3ff8a3466940e2f43172bb8dbc2201f553df50a17e5": "2026-12-17T00:54:46Z",
+    "18e3ebb4fecdf137676888d61b9be9c3e0343d11ba04cb7c30dc86f0c98eb30f": "2026-12-17T00:54:46Z",
+    "e8c43dc96a458296f0b5ef071c66a6c046237f8a5fb5dee08aefe7970f6bc4f7": "2026-12-17T00:54:46Z",
+    "507c84dcf4968983bbd212a09eea24eb60253b268caae1c16db5cdef249a02ae": "2026-12-17T00:54:46Z",
+    "97afa077acea031ccffde796daaf3ae060094832e5b2717c5359bfe219aac1e2": "2026-12-17T00:54:46Z",
+    "001d9b4b67087642c3d5d6ede222189e7096b6756bc098b5a9858d26815c4faf": "2026-12-17T00:54:46Z",
+    "8b46077170991631bb9336cd8120bed8b914aabbe9a8b012513a10bef9e69212": "2026-12-17T00:54:46Z",
+    "24e8d14478b6c41043f4517f9b63c07e0c7b324f65a8d7869675e4e2d64d2ece": "2026-12-17T00:54:46Z"
   }
 }
