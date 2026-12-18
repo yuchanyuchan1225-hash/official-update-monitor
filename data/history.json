@@ -7017,9 +7017,218 @@
       "updated_at": "2026-12-16T08:00:00Z",
       "date_raw": "Wed, 16 Dec 2026 08:00:00 GMT",
       "first_discovered_at": "2026-12-17T22:46:22Z"
+    },
+    "1d98445f15288af7764714185c695bec865839dfff0077092f7a1d612c3a3576": {
+      "item_id": "1d98445f15288af7764714185c695bec865839dfff0077092f7a1d612c3a3576",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 G7 instances now available in additional Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+      "published_at": "2026-12-18T18:00:00Z",
+      "updated_at": "2026-12-18T18:00:00Z",
+      "date_raw": "Fri, 18 Dec 2026 18:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "ea4c96703041e083086d2290e223b418db39434ae54c1de3ce0fb2a5555c65b9": {
+      "item_id": "ea4c96703041e083086d2290e223b418db39434ae54c1de3ce0fb2a5555c65b9",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+      "published_at": "2026-12-18T18:00:00Z",
+      "updated_at": "2026-12-18T18:00:00Z",
+      "date_raw": "Fri, 18 Dec 2026 18:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "f52afca204c79d927acd656aeb3852d120abba9c4e11aeb4ea05dc455c921582": {
+      "item_id": "f52afca204c79d927acd656aeb3852d120abba9c4e11aeb4ea05dc455c921582",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+      "published_at": "2026-12-18T17:37:00Z",
+      "updated_at": "2026-12-18T17:37:00Z",
+      "date_raw": "Fri, 18 Dec 2026 17:37:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "1d7eca865180b341567cd8ff0030047c289d5fa7ed81d19512148b1ccdf4fabc": {
+      "item_id": "1d7eca865180b341567cd8ff0030047c289d5fa7ed81d19512148b1ccdf4fabc",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
+      "published_at": "2026-12-18T17:15:00Z",
+      "updated_at": "2026-12-18T17:15:00Z",
+      "date_raw": "Fri, 18 Dec 2026 17:15:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "3e7b0b0a285253e9e610bf1ea893839fab692866f407d916c87f7e4b38aed483": {
+      "item_id": "3e7b0b0a285253e9e610bf1ea893839fab692866f407d916c87f7e4b38aed483",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+      "published_at": "2026-12-18T16:00:00Z",
+      "updated_at": "2026-12-18T16:00:00Z",
+      "date_raw": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "7f8f73d52369bb697e3cabdf5c3584fcdf608eaec577e9e81a4aefd13aae849f": {
+      "item_id": "7f8f73d52369bb697e3cabdf5c3584fcdf608eaec577e9e81a4aefd13aae849f",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+      "published_at": "2026-12-18T08:00:00Z",
+      "updated_at": "2026-12-18T08:00:00Z",
+      "date_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "6c7247f140aed7789e55c9f86bb458d84ebe9f8a6a757e92e019a8ce8b2a8d8d": {
+      "item_id": "6c7247f140aed7789e55c9f86bb458d84ebe9f8a6a757e92e019a8ce8b2a8d8d",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+      "published_at": "2026-12-18T08:00:00Z",
+      "updated_at": "2026-12-18T08:00:00Z",
+      "date_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "520ec581d671fac146bc26735d120a9ad69484d530b1432532ae67da76c7350b": {
+      "item_id": "520ec581d671fac146bc26735d120a9ad69484d530b1432532ae67da76c7350b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+      "published_at": "2026-12-18T08:00:00Z",
+      "updated_at": "2026-12-18T08:00:00Z",
+      "date_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "1a3256a66972bcf59059fdb7ff65984d8d0ace152064823788fe0360425e2624": {
+      "item_id": "1a3256a66972bcf59059fdb7ff65984d8d0ace152064823788fe0360425e2624",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+      "published_at": "2026-12-18T08:00:00Z",
+      "updated_at": "2026-12-18T08:00:00Z",
+      "date_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "749e5e5b0d624991bdd195e2e3308596c933c0089e15908beb381ae17ef60f8c": {
+      "item_id": "749e5e5b0d624991bdd195e2e3308596c933c0089e15908beb381ae17ef60f8c",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
+      "published_at": "2026-12-18T04:15:00Z",
+      "updated_at": "2026-12-18T04:15:00Z",
+      "date_raw": "Fri, 18 Dec 2026 04:15:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "1cc5494a79ce8c8e287fc63cdc6479ecfbe7485d99045330b9209ca2ffe4b913": {
+      "item_id": "1cc5494a79ce8c8e287fc63cdc6479ecfbe7485d99045330b9209ca2ffe4b913",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+      "published_at": "2026-12-17T22:56:00Z",
+      "updated_at": "2026-12-17T22:56:00Z",
+      "date_raw": "Thu, 17 Dec 2026 22:56:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "a78fd38af578ab4bea658e8487f397a3d895cefa840f474af912d1aeb181acd6": {
+      "item_id": "a78fd38af578ab4bea658e8487f397a3d895cefa840f474af912d1aeb181acd6",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+      "published_at": "2026-12-17T22:00:00Z",
+      "updated_at": "2026-12-17T22:00:00Z",
+      "date_raw": "Thu, 17 Dec 2026 22:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "6e20719bb265ab696aaefa832a9ba03731854a0743858d473b1ddf5b4c887b2a": {
+      "item_id": "6e20719bb265ab696aaefa832a9ba03731854a0743858d473b1ddf5b4c887b2a",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+      "published_at": "2026-12-17T21:10:00Z",
+      "updated_at": "2026-12-17T21:10:00Z",
+      "date_raw": "Thu, 17 Dec 2026 21:10:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "86b53da9510e16fb46aad3bcb489f7f5878e872530af061c1f9a30507445b1cd": {
+      "item_id": "86b53da9510e16fb46aad3bcb489f7f5878e872530af061c1f9a30507445b1cd",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon CloudWatch now supports AWS Config configuration items",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+      "published_at": "2026-12-17T18:00:00Z",
+      "updated_at": "2026-12-17T18:00:00Z",
+      "date_raw": "Thu, 17 Dec 2026 18:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "30ea884104767f24d4cb68ae754bd4ab2560d4872758cb67f5593006adafc5e7": {
+      "item_id": "30ea884104767f24d4cb68ae754bd4ab2560d4872758cb67f5593006adafc5e7",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+      "published_at": "2026-12-17T17:00:00Z",
+      "updated_at": "2026-12-17T17:00:00Z",
+      "date_raw": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "f8a32e751e8c919d420974929ea503a6dc884b7de8110b10ad84bb25e6a7e6ee": {
+      "item_id": "f8a32e751e8c919d420974929ea503a6dc884b7de8110b10ad84bb25e6a7e6ee",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+      "published_at": "2026-12-17T16:00:00Z",
+      "updated_at": "2026-12-17T16:00:00Z",
+      "date_raw": "Thu, 17 Dec 2026 16:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "6fca768ecde94c884a5189fd749c3e470ffa88fc9f106d561501378ef69ddcb5": {
+      "item_id": "6fca768ecde94c884a5189fd749c3e470ffa88fc9f106d561501378ef69ddcb5",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+      "published_at": "2026-12-17T08:00:00Z",
+      "updated_at": "2026-12-17T08:00:00Z",
+      "date_raw": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "9a00f38c79f6cb46e6cc42236193401c89b6dc5aafd22afc2e2af88508bc6e30": {
+      "item_id": "9a00f38c79f6cb46e6cc42236193401c89b6dc5aafd22afc2e2af88508bc6e30",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
+      "published_at": "2026-12-17T08:00:00Z",
+      "updated_at": "2026-12-17T08:00:00Z",
+      "date_raw": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "a60f491cac6bc730fd84b3ac57ca1375ccdee9eb84a906260b9200bb2826228b": {
+      "item_id": "a60f491cac6bc730fd84b3ac57ca1375ccdee9eb84a906260b9200bb2826228b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud",
+      "published_at": "2026-12-16T16:00:00Z",
+      "updated_at": "2026-12-16T16:00:00Z",
+      "date_raw": "Wed, 16 Dec 2026 16:00:00 GMT",
+      "first_discovered_at": "2026-12-18T22:44:04Z"
     }
   },
-  "last_run_at": "2026-12-17T22:46:22Z",
+  "last_run_at": "2026-12-18T22:44:04Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -7326,6 +7535,17 @@
     "1b3834ba196ea12eb28a067da54d08283baf35dd8b94ac0a081833ec277eaf07": "2026-12-17T22:46:22Z",
     "e34dc5954b7ba8dca77b68f971ed5a856de52e49c6c723afccbcbd872ed37382": "2026-12-17T22:46:22Z",
     "8c4652f58bf81b9602daa7b6479a0d158529c1559f8ba9f461d995e16d4b30ab": "2026-12-17T22:46:22Z",
-    "0ce48b72f58324f4d3ce1ecf4beea336610df196915dbc9432f1db8c5e92ce37": "2026-12-17T22:46:22Z"
+    "0ce48b72f58324f4d3ce1ecf4beea336610df196915dbc9432f1db8c5e92ce37": "2026-12-17T22:46:22Z",
+    "9ce91bd8376337dfa6dea09693ea77084c2ad492a3144b458ec01a30ce44819f": "2026-12-18T22:44:04Z",
+    "ac4dc8f52cbb6c397fa78ab46d7678374ee494ade8274f90692b4fc1526e29a8": "2026-12-18T22:44:04Z",
+    "28f3b3100604f3719e68ab51a0eeb75de62f051f00f4040b2dd1ef81bd12570c": "2026-12-18T22:44:04Z",
+    "5753815647ebe439e9835895b22ed1b69be7e736e59501c97da7d6a98d3b4273": "2026-12-18T22:44:04Z",
+    "1086d9ac9abc96ae72539e3e7bcc440ad89903e66a70151be44a7aa31f6c3c93": "2026-12-18T22:44:04Z",
+    "68d485c38be5beb5cd9c22c4a261569578d97fbeb5310dc6262573854365fe9a": "2026-12-18T22:44:04Z",
+    "c8eb98dfc3a4942a271ca16f673841b46edea804049dd3b7dbb560a29ab2bddd": "2026-12-18T22:44:04Z",
+    "a1097c1e9a387331cb3ec19cb39636bc25c65c5ebde589a698a8d0ce52463911": "2026-12-18T22:44:04Z",
+    "e4da26285243d8af907051030dd26c3369f4fbfacb2efe2ff9ef8b657be44900": "2026-12-18T22:44:04Z",
+    "f26bc3b7ff64266ec92ab90beb8c006e8e2f158316fae9522025db4a7f2aa437": "2026-12-18T22:44:04Z",
+    "f31667a1da885e8677b19e728eb2e2e1b2938cdf0be8aac5f4d2da5428efb99d": "2026-12-18T22:44:04Z"
   }
 }
