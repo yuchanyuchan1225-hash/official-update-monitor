@@ -7226,9 +7226,75 @@
       "updated_at": "2026-12-16T16:00:00Z",
       "date_raw": "Wed, 16 Dec 2026 16:00:00 GMT",
       "first_discovered_at": "2026-12-18T22:44:04Z"
+    },
+    "ef970d22af6201fe625dc9c4a67a5fe8a2f1fa1f696d140fd30ad56a2e6f7a4b": {
+      "item_id": "ef970d22af6201fe625dc9c4a67a5fe8a2f1fa1f696d140fd30ad56a2e6f7a4b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "published_at": "2026-12-18T22:43:00Z",
+      "updated_at": "2026-12-18T22:43:00Z",
+      "date_raw": "Fri, 18 Dec 2026 22:43:00 GMT",
+      "first_discovered_at": "2026-12-19T22:04:06Z"
+    },
+    "d72426f8bae99b17524d8605a8f5940a8963102cd59a46183c2d0d31187892e2": {
+      "item_id": "d72426f8bae99b17524d8605a8f5940a8963102cd59a46183c2d0d31187892e2",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+      "published_at": "2026-12-18T19:32:00Z",
+      "updated_at": "2026-12-18T19:32:00Z",
+      "date_raw": "Fri, 18 Dec 2026 19:32:00 GMT",
+      "first_discovered_at": "2026-12-19T22:04:06Z"
+    },
+    "77cb6d34958dac21782822f4e2adbfcace960246c5492f707cdf3fbb3006803c": {
+      "item_id": "77cb6d34958dac21782822f4e2adbfcace960246c5492f707cdf3fbb3006803c",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+      "published_at": "2026-12-18T19:23:00Z",
+      "updated_at": "2026-12-18T19:23:00Z",
+      "date_raw": "Fri, 18 Dec 2026 19:23:00 GMT",
+      "first_discovered_at": "2026-12-19T22:04:06Z"
+    },
+    "b733373bcaf8f0bf84200197ea2d1d9a4030ae11220df33a5f595eae1760457f": {
+      "item_id": "b733373bcaf8f0bf84200197ea2d1d9a4030ae11220df33a5f595eae1760457f",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+      "published_at": "2026-12-18T08:08:00Z",
+      "updated_at": "2026-12-18T08:08:00Z",
+      "date_raw": "Fri, 18 Dec 2026 08:08:00 GMT",
+      "first_discovered_at": "2026-12-19T22:04:06Z"
+    },
+    "0a214c83435489d82f3cdf7a38b9aafa6b182128efbeecc9d4d8a520e623891f": {
+      "item_id": "0a214c83435489d82f3cdf7a38b9aafa6b182128efbeecc9d4d8a520e623891f",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+      "published_at": "2026-12-18T08:00:00Z",
+      "updated_at": "2026-12-18T08:00:00Z",
+      "date_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-19T22:04:06Z"
+    },
+    "1c36d464cd2a0aa298b02f00a2e66218796cf1f14e910303fb561e54cdf0ec96": {
+      "item_id": "1c36d464cd2a0aa298b02f00a2e66218796cf1f14e910303fb561e54cdf0ec96",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Interconnect - last mile launches partner discovery service",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
+      "published_at": "2026-12-18T08:00:00Z",
+      "updated_at": "2026-12-18T08:00:00Z",
+      "date_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-19T22:04:06Z"
     }
   },
-  "last_run_at": "2026-12-18T22:44:04Z",
+  "last_run_at": "2026-12-19T22:04:06Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -7546,6 +7612,7 @@
     "a1097c1e9a387331cb3ec19cb39636bc25c65c5ebde589a698a8d0ce52463911": "2026-12-18T22:44:04Z",
     "e4da26285243d8af907051030dd26c3369f4fbfacb2efe2ff9ef8b657be44900": "2026-12-18T22:44:04Z",
     "f26bc3b7ff64266ec92ab90beb8c006e8e2f158316fae9522025db4a7f2aa437": "2026-12-18T22:44:04Z",
-    "f31667a1da885e8677b19e728eb2e2e1b2938cdf0be8aac5f4d2da5428efb99d": "2026-12-18T22:44:04Z"
+    "f31667a1da885e8677b19e728eb2e2e1b2938cdf0be8aac5f4d2da5428efb99d": "2026-12-18T22:44:04Z",
+    "48cf202475cc4be7daf1ce9dd23d0141ec6dc2b9b7ec1024407d85711e621a01": "2026-12-19T22:04:06Z"
   }
 }
