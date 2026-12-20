@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-19T22:04:06Z",
+  "run_at": "2026-12-20T22:19:18Z",
   "sources": [
     {
-      "run_at": "2026-12-19T22:04:06Z",
+      "run_at": "2026-12-20T22:19:18Z",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
       "source_url": "https://aws.amazon.com/new/feed/",
@@ -12,12 +12,12 @@
       "final_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "content_type": "application/rss+xml",
       "items_parsed": 100,
-      "new_items": 6,
-      "recent_new_items": 1,
+      "new_items": 0,
+      "recent_new_items": 0,
       "error": null
     },
     {
-      "run_at": "2026-12-19T22:04:06Z",
+      "run_at": "2026-12-20T22:19:18Z",
       "source_id": "azure_updates",
       "vendor": "Azure",
       "source_url": "https://azure.microsoft.com/en-us/updates/",
@@ -32,7 +32,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-19T22:04:06Z",
+      "run_at": "2026-12-20T22:19:18Z",
       "source_id": "meta_marketing_api",
       "vendor": "Meta Marketing API",
       "source_url": "https://developers.facebook.com/docs/graph-api/changelog/versions/?locale=en_US",
@@ -47,7 +47,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-19T22:04:06Z",
+      "run_at": "2026-12-20T22:19:18Z",
       "source_id": "salesforce_release_notes",
       "vendor": "Salesforce",
       "source_url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_change_log.htm&language=en_US&type=5",
@@ -62,7 +62,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-19T22:04:06Z",
+      "run_at": "2026-12-20T22:19:18Z",
       "source_id": "hubspot_product_blog",
       "vendor": "HubSpot",
       "source_url": "https://product.hubspot.com/blog/rss.xml",
@@ -77,7 +77,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-19T22:04:06Z",
+      "run_at": "2026-12-20T22:19:18Z",
       "source_id": "adobe_experience_cloud",
       "vendor": "Adobe Experience Cloud",
       "source_url": "https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current",
@@ -92,7 +92,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-19T22:04:06Z",
+      "run_at": "2026-12-20T22:19:18Z",
       "source_id": "braze_releases",
       "vendor": "Braze",
       "source_url": "https://www.braze.com/docs/releases",
@@ -107,7 +107,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-19T22:04:06Z",
+      "run_at": "2026-12-20T22:19:18Z",
       "source_id": "dotdigital_personalization",
       "vendor": "Dotdigital",
       "source_url": "https://personalization.help.dotdigital.com/en/articles/18226397-4-november-2026-personalization-release-notes",
@@ -122,88 +122,7 @@
       "error": null
     }
   ],
-  "new_items": [
-    {
-      "item_id": "ef970d22af6201fe625dc9c4a67a5fe8a2f1fa1f696d140fd30ad56a2e6f7a4b",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
-      "published_at": "2026-12-18T22:43:00Z",
-      "updated_at": "2026-12-18T22:43:00Z",
-      "date_raw": "Fri, 18 Dec 2026 22:43:00 GMT",
-      "first_discovered_at": "2026-12-19T22:04:06Z"
-    },
-    {
-      "item_id": "d72426f8bae99b17524d8605a8f5940a8963102cd59a46183c2d0d31187892e2",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
-      "published_at": "2026-12-18T19:32:00Z",
-      "updated_at": "2026-12-18T19:32:00Z",
-      "date_raw": "Fri, 18 Dec 2026 19:32:00 GMT",
-      "first_discovered_at": "2026-12-19T22:04:06Z"
-    },
-    {
-      "item_id": "77cb6d34958dac21782822f4e2adbfcace960246c5492f707cdf3fbb3006803c",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
-      "published_at": "2026-12-18T19:23:00Z",
-      "updated_at": "2026-12-18T19:23:00Z",
-      "date_raw": "Fri, 18 Dec 2026 19:23:00 GMT",
-      "first_discovered_at": "2026-12-19T22:04:06Z"
-    },
-    {
-      "item_id": "b733373bcaf8f0bf84200197ea2d1d9a4030ae11220df33a5f595eae1760457f",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
-      "published_at": "2026-12-18T08:08:00Z",
-      "updated_at": "2026-12-18T08:08:00Z",
-      "date_raw": "Fri, 18 Dec 2026 08:08:00 GMT",
-      "first_discovered_at": "2026-12-19T22:04:06Z"
-    },
-    {
-      "item_id": "0a214c83435489d82f3cdf7a38b9aafa6b182128efbeecc9d4d8a520e623891f",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon VPC IPAM policies now support Network Load Balancers",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
-      "published_at": "2026-12-18T08:00:00Z",
-      "updated_at": "2026-12-18T08:00:00Z",
-      "date_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "first_discovered_at": "2026-12-19T22:04:06Z"
-    },
-    {
-      "item_id": "1c36d464cd2a0aa298b02f00a2e66218796cf1f14e910303fb561e54cdf0ec96",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "AWS Interconnect - last mile launches partner discovery service",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
-      "published_at": "2026-12-18T08:00:00Z",
-      "updated_at": "2026-12-18T08:00:00Z",
-      "date_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "first_discovered_at": "2026-12-19T22:04:06Z"
-    }
-  ],
-  "recent_new_items": [
-    {
-      "item_id": "ef970d22af6201fe625dc9c4a67a5fe8a2f1fa1f696d140fd30ad56a2e6f7a4b",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
-      "published_at": "2026-12-18T22:43:00Z",
-      "updated_at": "2026-12-18T22:43:00Z",
-      "date_raw": "Fri, 18 Dec 2026 22:43:00 GMT",
-      "first_discovered_at": "2026-12-19T22:04:06Z",
-      "event_type": "published",
-      "event_at": "2026-12-18T22:43:00Z"
-    }
-  ],
+  "new_items": [],
+  "recent_new_items": [],
   "recent_window_hours": 24
 }
