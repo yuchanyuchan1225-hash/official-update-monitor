@@ -7468,9 +7468,64 @@
       "updated_at": "2026-12-18T08:00:00Z",
       "date_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
       "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "8ae37d79d2fb6ae79d2cd17a0869a1d482f717861aaad7874baa072dc463fa0b": {
+      "item_id": "8ae37d79d2fb6ae79d2cd17a0869a1d482f717861aaad7874baa072dc463fa0b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Cognito now supports shared managed login branding",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+      "published_at": "2026-12-22T19:00:00Z",
+      "updated_at": "2026-12-22T19:00:00Z",
+      "date_raw": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "first_discovered_at": "2026-12-22T23:48:14Z"
+    },
+    "06a33d54625df1dfd5a30ca089d489995c2e068e1b66aeb1e5246fe6616ef9b8": {
+      "item_id": "06a33d54625df1dfd5a30ca089d489995c2e068e1b66aeb1e5246fe6616ef9b8",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+      "published_at": "2026-12-22T18:24:00Z",
+      "updated_at": "2026-12-22T18:24:00Z",
+      "date_raw": "Tue, 22 Dec 2026 18:24:00 GMT",
+      "first_discovered_at": "2026-12-22T23:48:14Z"
+    },
+    "8484033a411fbf8a6f9d40d7e29eee853439725d0a5e5c54ff581ba282dbde77": {
+      "item_id": "8484033a411fbf8a6f9d40d7e29eee853439725d0a5e5c54ff581ba282dbde77",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+      "published_at": "2026-12-22T17:00:00Z",
+      "updated_at": "2026-12-22T17:00:00Z",
+      "date_raw": "Tue, 22 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-22T23:48:14Z"
+    },
+    "97fc1f4bbc08629c6f023e20caff00a2dd16c508b961ccaed3f7d5ea8b025e8d": {
+      "item_id": "97fc1f4bbc08629c6f023e20caff00a2dd16c508b961ccaed3f7d5ea8b025e8d",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+      "published_at": "2026-12-22T08:30:00Z",
+      "updated_at": "2026-12-22T08:30:00Z",
+      "date_raw": "Tue, 22 Dec 2026 08:30:00 GMT",
+      "first_discovered_at": "2026-12-22T23:48:14Z"
+    },
+    "ddb88f71caff576ff3212b4618888b9e8e6af48183f57f25f070cb5e738cf318": {
+      "item_id": "ddb88f71caff576ff3212b4618888b9e8e6af48183f57f25f070cb5e738cf318",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Organizations now protects primary email with multi-party approval",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+      "published_at": "2026-12-22T08:00:00Z",
+      "updated_at": "2026-12-22T08:00:00Z",
+      "date_raw": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-22T23:48:14Z"
     }
   },
-  "last_run_at": "2026-12-22T01:21:06Z",
+  "last_run_at": "2026-12-22T23:48:14Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -7802,6 +7857,11 @@
     "028704fb8df75c83865752e86f53993c109d90f8d5155b55ea9d70187cd203e6": "2026-12-22T01:21:06Z",
     "65976ab8068ad65a0720cc9bc77ad75e5f081962a8e4c93fd1892b1b23682275": "2026-12-22T01:21:06Z",
     "9b689cc8366aeeceb90e2e341ab1a0d72a98c31921ff76be4e0537ae7175e063": "2026-12-22T01:21:06Z",
-    "c12e315617e66fed0cbb792472cc29546b3c9dbcd32c8490c06f676de46c3771": "2026-12-22T01:21:06Z"
+    "c12e315617e66fed0cbb792472cc29546b3c9dbcd32c8490c06f676de46c3771": "2026-12-22T01:21:06Z",
+    "172cad6587c560955e0ef6d928fbcb0682e8716cc490f24e3d2991ecc6a2b0cf": "2026-12-22T23:48:14Z",
+    "9ad9d8b0b10df8d874812004619dd8ff1575762115954738e8d42861d4be6b2d": "2026-12-22T23:48:14Z",
+    "29a6216b797c404784322f25f9d042bf5b6fa9067210cb7811b6e7c2d4d2a2bb": "2026-12-22T23:48:14Z",
+    "a1241911cd06dc14f3e877635a758e54c824060bf62e7b9274f507cd7c5812aa": "2026-12-22T23:48:14Z",
+    "b5e47bcaa789651bef76b663d203ad513e3c5091d40354cdb39d5bfed35bf90a": "2026-12-22T23:48:14Z"
   }
 }
