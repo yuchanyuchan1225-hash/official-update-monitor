@@ -7292,9 +7292,185 @@
       "updated_at": "2026-12-18T08:00:00Z",
       "date_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
       "first_discovered_at": "2026-12-19T22:04:06Z"
+    },
+    "87dc0d215a098c413aae2f2e9a6aab00a72cdf01e364076722006e78c2abdcbb": {
+      "item_id": "87dc0d215a098c413aae2f2e9a6aab00a72cdf01e364076722006e78c2abdcbb",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon VPC now supports custom rule limits for individual security groups",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+      "published_at": "2026-12-21T23:31:00Z",
+      "updated_at": "2026-12-21T23:31:00Z",
+      "date_raw": "Mon, 21 Dec 2026 23:31:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "dcf2d169a6073488f2f686ddfb8de35fd90682a145773599f2f6cd6c0a9298c9": {
+      "item_id": "dcf2d169a6073488f2f686ddfb8de35fd90682a145773599f2f6cd6c0a9298c9",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+      "published_at": "2026-12-21T23:12:00Z",
+      "updated_at": "2026-12-21T23:12:00Z",
+      "date_raw": "Mon, 21 Dec 2026 23:12:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "a2bd2ea827e30a84e3fdf7a36d82413335334f8c968710f1025a9c494e029480": {
+      "item_id": "a2bd2ea827e30a84e3fdf7a36d82413335334f8c968710f1025a9c494e029480",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+      "published_at": "2026-12-21T20:25:00Z",
+      "updated_at": "2026-12-21T20:25:00Z",
+      "date_raw": "Mon, 21 Dec 2026 20:25:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "5485c07f90461546a75cfdd088b0a4f11b53ff6dcf0197d8c7e60678b684a218": {
+      "item_id": "5485c07f90461546a75cfdd088b0a4f11b53ff6dcf0197d8c7e60678b684a218",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+      "published_at": "2026-12-21T20:13:00Z",
+      "updated_at": "2026-12-21T20:13:00Z",
+      "date_raw": "Mon, 21 Dec 2026 20:13:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "63c1a78f0676fe75ce0fcb13f3be4f985e61a80dbf49f7c142f3e5d407ca8930": {
+      "item_id": "63c1a78f0676fe75ce0fcb13f3be4f985e61a80dbf49f7c142f3e5d407ca8930",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+      "published_at": "2026-12-21T20:00:00Z",
+      "updated_at": "2026-12-21T20:00:00Z",
+      "date_raw": "Mon, 21 Dec 2026 20:00:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "8e70945cc593b65fe5312d29cbdc23f38c24082a5a644a067ae665b6180a6fea": {
+      "item_id": "8e70945cc593b65fe5312d29cbdc23f38c24082a5a644a067ae665b6180a6fea",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+      "published_at": "2026-12-21T18:30:00Z",
+      "updated_at": "2026-12-21T18:30:00Z",
+      "date_raw": "Mon, 21 Dec 2026 18:30:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "51483555e30b57275a4c3bc2fc7d5dc3018c30840161713d7f52aac7e4d7ed22": {
+      "item_id": "51483555e30b57275a4c3bc2fc7d5dc3018c30840161713d7f52aac7e4d7ed22",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+      "published_at": "2026-12-21T16:06:00Z",
+      "updated_at": "2026-12-21T16:06:00Z",
+      "date_raw": "Mon, 21 Dec 2026 16:06:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "b570800b6d2c068237273ed43a767b2c08e5e3e737f126686a5e0e6fedc8f987": {
+      "item_id": "b570800b6d2c068237273ed43a767b2c08e5e3e737f126686a5e0e6fedc8f987",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
+      "published_at": "2026-12-21T16:00:00Z",
+      "updated_at": "2026-12-21T16:00:00Z",
+      "date_raw": "Mon, 21 Dec 2026 16:00:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "090ee08a62bd796d6cf0170c3aae1b6baff8b5cebf6a7dd985297fa6aedb0f62": {
+      "item_id": "090ee08a62bd796d6cf0170c3aae1b6baff8b5cebf6a7dd985297fa6aedb0f62",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+      "published_at": "2026-12-21T16:00:00Z",
+      "updated_at": "2026-12-21T16:00:00Z",
+      "date_raw": "Mon, 21 Dec 2026 16:00:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "4bb5dd37fb84a2c94d0bf2b4937a0704e8a1d35f4754092f3426f6b16cd6b712": {
+      "item_id": "4bb5dd37fb84a2c94d0bf2b4937a0704e8a1d35f4754092f3426f6b16cd6b712",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+      "published_at": "2026-12-21T15:00:00Z",
+      "updated_at": "2026-12-21T15:00:00Z",
+      "date_raw": "Mon, 21 Dec 2026 15:00:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "ba8d2b443e3a9dfdd5fa0f8f09363f9631911ab90bb1f0113db5e45562f0d9b3": {
+      "item_id": "ba8d2b443e3a9dfdd5fa0f8f09363f9631911ab90bb1f0113db5e45562f0d9b3",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
+      "published_at": "2026-12-21T13:00:00Z",
+      "updated_at": "2026-12-21T13:00:00Z",
+      "date_raw": "Mon, 21 Dec 2026 13:00:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "6e215d94114487421f0694a7a9986723fdd8de87a89918a3c052f1c16257e6c4": {
+      "item_id": "6e215d94114487421f0694a7a9986723fdd8de87a89918a3c052f1c16257e6c4",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon SQS now supports up to 100 message attributes",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
+      "published_at": "2026-12-21T08:00:00Z",
+      "updated_at": "2026-12-21T08:00:00Z",
+      "date_raw": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "50e46df403252fa0789dc3e6454d8e0241cdb523eb8b55857e56641f72038eda": {
+      "item_id": "50e46df403252fa0789dc3e6454d8e0241cdb523eb8b55857e56641f72038eda",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/",
+      "published_at": "2026-12-21T08:00:00Z",
+      "updated_at": "2026-12-21T08:00:00Z",
+      "date_raw": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "77a5f9205637a43eb25c0982406af07bcdd6710f6c8b4245030442f587f97241": {
+      "item_id": "77a5f9205637a43eb25c0982406af07bcdd6710f6c8b4245030442f587f97241",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Payment Cryptography now available in Asia Pacific (New Zealand)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-payment-cryptography-asia/",
+      "published_at": "2026-12-18T21:00:00Z",
+      "updated_at": "2026-12-18T21:00:00Z",
+      "date_raw": "Fri, 18 Dec 2026 21:00:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "6ff1bf4faf277ae6eae8f0c3664585ebbb64125be276d82226d8ae75618a82a5": {
+      "item_id": "6ff1bf4faf277ae6eae8f0c3664585ebbb64125be276d82226d8ae75618a82a5",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon WorkSpaces Personal now supports restore and rebuild from multiple snapshots",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-restore-rebuild-snapshots/",
+      "published_at": "2026-12-18T08:00:00Z",
+      "updated_at": "2026-12-18T08:00:00Z",
+      "date_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
+    },
+    "68fdab8c025a491397d11e177a25a0eff16da3c5d4cce766454505ace14cbdd9": {
+      "item_id": "68fdab8c025a491397d11e177a25a0eff16da3c5d4cce766454505ace14cbdd9",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
+      "published_at": "2026-12-18T08:00:00Z",
+      "updated_at": "2026-12-18T08:00:00Z",
+      "date_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-22T01:21:06Z"
     }
   },
-  "last_run_at": "2026-12-20T22:19:18Z",
+  "last_run_at": "2026-12-22T01:21:06Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -7613,6 +7789,19 @@
     "e4da26285243d8af907051030dd26c3369f4fbfacb2efe2ff9ef8b657be44900": "2026-12-18T22:44:04Z",
     "f26bc3b7ff64266ec92ab90beb8c006e8e2f158316fae9522025db4a7f2aa437": "2026-12-18T22:44:04Z",
     "f31667a1da885e8677b19e728eb2e2e1b2938cdf0be8aac5f4d2da5428efb99d": "2026-12-18T22:44:04Z",
-    "48cf202475cc4be7daf1ce9dd23d0141ec6dc2b9b7ec1024407d85711e621a01": "2026-12-19T22:04:06Z"
+    "48cf202475cc4be7daf1ce9dd23d0141ec6dc2b9b7ec1024407d85711e621a01": "2026-12-19T22:04:06Z",
+    "112cacb78c2442e72407a98d0746ea6d2b6bf1689a2672a051ca4906649f4a83": "2026-12-22T01:21:06Z",
+    "a39a2e7a96f9f146251991c8f629912f804bfd976577c643b6cfa605352610e9": "2026-12-22T01:21:06Z",
+    "e2f3f3b201eddc6f1bded349c34ba90cf9b9136bb11e0661f0be9ea765956db0": "2026-12-22T01:21:06Z",
+    "c0e6c9029f8025a389833cc6a57d67e2225c8242661c8ca87657f26875c23cc3": "2026-12-22T01:21:06Z",
+    "56224737f051409c19c2e5c6056c421b6f81531b38f33ccd4296eac9063a505c": "2026-12-22T01:21:06Z",
+    "bcc793ca8b68efb1696f853e2676ef5c580a6ce869ce79f837c6154908716669": "2026-12-22T01:21:06Z",
+    "11e5a48d8c805c5298450205d799ee648520c0f2a6b6af4004a424b23d86359a": "2026-12-22T01:21:06Z",
+    "59f5517d3bc589cba9dd3353cf1d2521275b1a7f12197bc4d48db62c84fb4e14": "2026-12-22T01:21:06Z",
+    "0cbcb2c964333e2fd1dbba6a61c96a472a7da3fe397e8d9d69dfceb2493e32bd": "2026-12-22T01:21:06Z",
+    "028704fb8df75c83865752e86f53993c109d90f8d5155b55ea9d70187cd203e6": "2026-12-22T01:21:06Z",
+    "65976ab8068ad65a0720cc9bc77ad75e5f081962a8e4c93fd1892b1b23682275": "2026-12-22T01:21:06Z",
+    "9b689cc8366aeeceb90e2e341ab1a0d72a98c31921ff76be4e0537ae7175e063": "2026-12-22T01:21:06Z",
+    "c12e315617e66fed0cbb792472cc29546b3c9dbcd32c8490c06f676de46c3771": "2026-12-22T01:21:06Z"
   }
 }
