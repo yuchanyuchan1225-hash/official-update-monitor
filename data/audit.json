@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-22T23:48:14Z",
+  "run_at": "2026-12-23T23:42:43Z",
   "sources": [
     {
-      "run_at": "2026-12-22T23:48:14Z",
+      "run_at": "2026-12-23T23:42:43Z",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
       "source_url": "https://aws.amazon.com/new/feed/",
@@ -12,12 +12,12 @@
       "final_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "content_type": "application/rss+xml",
       "items_parsed": 100,
-      "new_items": 5,
-      "recent_new_items": 5,
+      "new_items": 14,
+      "recent_new_items": 6,
       "error": null
     },
     {
-      "run_at": "2026-12-22T23:48:14Z",
+      "run_at": "2026-12-23T23:42:43Z",
       "source_id": "azure_updates",
       "vendor": "Azure",
       "source_url": "https://azure.microsoft.com/en-us/updates/",
@@ -32,7 +32,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-22T23:48:14Z",
+      "run_at": "2026-12-23T23:42:43Z",
       "source_id": "meta_marketing_api",
       "vendor": "Meta Marketing API",
       "source_url": "https://developers.facebook.com/docs/graph-api/changelog/versions/?locale=en_US",
@@ -47,7 +47,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-22T23:48:14Z",
+      "run_at": "2026-12-23T23:42:43Z",
       "source_id": "salesforce_release_notes",
       "vendor": "Salesforce",
       "source_url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_change_log.htm&language=en_US&type=5",
@@ -62,7 +62,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-22T23:48:14Z",
+      "run_at": "2026-12-23T23:42:43Z",
       "source_id": "hubspot_product_blog",
       "vendor": "HubSpot",
       "source_url": "https://product.hubspot.com/blog/rss.xml",
@@ -77,7 +77,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-22T23:48:14Z",
+      "run_at": "2026-12-23T23:42:43Z",
       "source_id": "adobe_experience_cloud",
       "vendor": "Adobe Experience Cloud",
       "source_url": "https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current",
@@ -92,7 +92,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-22T23:48:14Z",
+      "run_at": "2026-12-23T23:42:43Z",
       "source_id": "braze_releases",
       "vendor": "Braze",
       "source_url": "https://www.braze.com/docs/releases",
@@ -107,7 +107,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-22T23:48:14Z",
+      "run_at": "2026-12-23T23:42:43Z",
       "source_id": "dotdigital_personalization",
       "vendor": "Dotdigital",
       "source_url": "https://personalization.help.dotdigital.com/en/articles/18226397-4-november-2026-personalization-release-notes",
@@ -116,7 +116,7 @@
       "http_status": 200,
       "final_url": "https://personalization.help.dotdigital.com/en/articles/18226397-4-november-2026-personalization-release-notes",
       "content_type": "text/html",
-      "items_parsed": 3,
+      "items_parsed": 2,
       "new_items": 0,
       "recent_new_items": 0,
       "error": null
@@ -124,126 +124,238 @@
   ],
   "new_items": [
     {
-      "item_id": "8ae37d79d2fb6ae79d2cd17a0869a1d482f717861aaad7874baa072dc463fa0b",
+      "item_id": "958c97d94dc70d6bdce61bfcbd214cdbf20ebe3a433e0d1b8fd3bc4d2a120ed7",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon Cognito now supports shared managed login branding",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
-      "published_at": "2026-12-22T19:00:00Z",
-      "updated_at": "2026-12-22T19:00:00Z",
-      "date_raw": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "first_discovered_at": "2026-12-22T23:48:14Z"
+      "title": "New AWS experience now places builders in four additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+      "published_at": "2026-12-23T18:11:00Z",
+      "updated_at": "2026-12-23T18:11:00Z",
+      "date_raw": "Wed, 23 Dec 2026 18:11:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
     },
     {
-      "item_id": "06a33d54625df1dfd5a30ca089d489995c2e068e1b66aeb1e5246fe6616ef9b8",
+      "item_id": "06da7cda881eb4a17d8ad8bd6e9fcbaeb835468e7cace9a64f1fad9b172c8702",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
-      "published_at": "2026-12-22T18:24:00Z",
-      "updated_at": "2026-12-22T18:24:00Z",
-      "date_raw": "Tue, 22 Dec 2026 18:24:00 GMT",
-      "first_discovered_at": "2026-12-22T23:48:14Z"
+      "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+      "published_at": "2026-12-23T17:00:00Z",
+      "updated_at": "2026-12-23T17:00:00Z",
+      "date_raw": "Wed, 23 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
     },
     {
-      "item_id": "8484033a411fbf8a6f9d40d7e29eee853439725d0a5e5c54ff581ba282dbde77",
+      "item_id": "c12d28c7e16034efbed8ed48f33b3257db9e5b9a92263bc73bbeb19f6c3e3f10",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
-      "published_at": "2026-12-22T17:00:00Z",
-      "updated_at": "2026-12-22T17:00:00Z",
-      "date_raw": "Tue, 22 Dec 2026 17:00:00 GMT",
-      "first_discovered_at": "2026-12-22T23:48:14Z"
+      "title": "Amazon EC2 M9g instances are now available in additional regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+      "published_at": "2026-12-23T16:36:00Z",
+      "updated_at": "2026-12-23T16:36:00Z",
+      "date_raw": "Wed, 23 Dec 2026 16:36:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
     },
     {
-      "item_id": "97fc1f4bbc08629c6f023e20caff00a2dd16c508b961ccaed3f7d5ea8b025e8d",
+      "item_id": "3ec9b1e681179605bd5f0573c5c0c7286b3441cd6d7adde5066cbd4f5e6bed76",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-      "published_at": "2026-12-22T08:30:00Z",
-      "updated_at": "2026-12-22T08:30:00Z",
-      "date_raw": "Tue, 22 Dec 2026 08:30:00 GMT",
-      "first_discovered_at": "2026-12-22T23:48:14Z"
+      "title": "Amazon EC2 C9g instances are now available in additional regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+      "published_at": "2026-12-23T16:26:00Z",
+      "updated_at": "2026-12-23T16:26:00Z",
+      "date_raw": "Wed, 23 Dec 2026 16:26:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
     },
     {
-      "item_id": "ddb88f71caff576ff3212b4618888b9e8e6af48183f57f25f070cb5e738cf318",
+      "item_id": "b19c442e91d9ced45c4dbb12526c200302b0b6804f5d7f5d62db7546b971110f",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "AWS Organizations now protects primary email with multi-party approval",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+      "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+      "published_at": "2026-12-23T08:00:06Z",
+      "updated_at": "2026-12-23T08:00:06Z",
+      "date_raw": "Wed, 23 Dec 2026 08:00:06 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    {
+      "item_id": "04a5e8e30a8f54a15b572bfd4ba4ccfb8af5c144002f74e2ff1fb6bbba26b258",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Account Management now supports self-service account reopening",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+      "published_at": "2026-12-23T00:49:00Z",
+      "updated_at": "2026-12-23T00:49:00Z",
+      "date_raw": "Wed, 23 Dec 2026 00:49:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    {
+      "item_id": "eccf5cd5ead964869d7a7ebe1fb2c9023a48d8967a20302c72d9f5af51452693",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+      "published_at": "2026-12-22T20:00:00Z",
+      "updated_at": "2026-12-22T20:00:00Z",
+      "date_raw": "Tue, 22 Dec 2026 20:00:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    {
+      "item_id": "d2662a9344ce486ead39e76d722de5416dd2a2ea21794352033f6a9b50764573",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
+      "published_at": "2026-12-22T15:50:00Z",
+      "updated_at": "2026-12-22T15:50:00Z",
+      "date_raw": "Tue, 22 Dec 2026 15:50:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    {
+      "item_id": "0e5db82da8afee6df0188915ea68202ad3ec499247f5379d25a2f9e909731893",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 M8gd instances are now available in additional regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
+      "published_at": "2026-12-22T15:47:00Z",
+      "updated_at": "2026-12-22T15:47:00Z",
+      "date_raw": "Tue, 22 Dec 2026 15:47:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    {
+      "item_id": "0c615d80cc393744ce712d4b2f9369c9faeb2d191df342bd76fe3642a2e721c6",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+      "published_at": "2026-12-22T15:40:00Z",
+      "updated_at": "2026-12-22T15:40:00Z",
+      "date_raw": "Tue, 22 Dec 2026 15:40:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    {
+      "item_id": "3599f8b36638a3e1c219807c7c6a399cc6603a2d881ccbc7c5f34093bc0fe9e8",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
+      "published_at": "2026-12-22T15:37:00Z",
+      "updated_at": "2026-12-22T15:37:00Z",
+      "date_raw": "Tue, 22 Dec 2026 15:37:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    {
+      "item_id": "5d812be78caba74a2807738bc5eadd1d2ec7fea9d61927ebd09fe2c48a2f8c6b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 C8gd instances now available in Europe (Paris) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
+      "published_at": "2026-12-22T15:34:00Z",
+      "updated_at": "2026-12-22T15:34:00Z",
+      "date_raw": "Tue, 22 Dec 2026 15:34:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    {
+      "item_id": "fc4f288e182f8051703fd88300c23e24742d75cbc6d55c235d806148a8378e6b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
       "published_at": "2026-12-22T08:00:00Z",
       "updated_at": "2026-12-22T08:00:00Z",
       "date_raw": "Tue, 22 Dec 2026 08:00:00 GMT",
-      "first_discovered_at": "2026-12-22T23:48:14Z"
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    {
+      "item_id": "e5805b35f3818287acd108c2304d921cd78bec27435f73d469fbd465a1b90a5a",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+      "published_at": "2026-12-21T23:00:00Z",
+      "updated_at": "2026-12-21T23:00:00Z",
+      "date_raw": "Mon, 21 Dec 2026 23:00:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
     }
   ],
   "recent_new_items": [
     {
-      "item_id": "8ae37d79d2fb6ae79d2cd17a0869a1d482f717861aaad7874baa072dc463fa0b",
+      "item_id": "958c97d94dc70d6bdce61bfcbd214cdbf20ebe3a433e0d1b8fd3bc4d2a120ed7",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon Cognito now supports shared managed login branding",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
-      "published_at": "2026-12-22T19:00:00Z",
-      "updated_at": "2026-12-22T19:00:00Z",
-      "date_raw": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "first_discovered_at": "2026-12-22T23:48:14Z",
+      "title": "New AWS experience now places builders in four additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+      "published_at": "2026-12-23T18:11:00Z",
+      "updated_at": "2026-12-23T18:11:00Z",
+      "date_raw": "Wed, 23 Dec 2026 18:11:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z",
       "event_type": "published",
-      "event_at": "2026-12-22T19:00:00Z"
+      "event_at": "2026-12-23T18:11:00Z"
     },
     {
-      "item_id": "06a33d54625df1dfd5a30ca089d489995c2e068e1b66aeb1e5246fe6616ef9b8",
+      "item_id": "06da7cda881eb4a17d8ad8bd6e9fcbaeb835468e7cace9a64f1fad9b172c8702",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
-      "published_at": "2026-12-22T18:24:00Z",
-      "updated_at": "2026-12-22T18:24:00Z",
-      "date_raw": "Tue, 22 Dec 2026 18:24:00 GMT",
-      "first_discovered_at": "2026-12-22T23:48:14Z",
+      "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+      "published_at": "2026-12-23T17:00:00Z",
+      "updated_at": "2026-12-23T17:00:00Z",
+      "date_raw": "Wed, 23 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z",
       "event_type": "published",
-      "event_at": "2026-12-22T18:24:00Z"
+      "event_at": "2026-12-23T17:00:00Z"
     },
     {
-      "item_id": "8484033a411fbf8a6f9d40d7e29eee853439725d0a5e5c54ff581ba282dbde77",
+      "item_id": "c12d28c7e16034efbed8ed48f33b3257db9e5b9a92263bc73bbeb19f6c3e3f10",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
-      "published_at": "2026-12-22T17:00:00Z",
-      "updated_at": "2026-12-22T17:00:00Z",
-      "date_raw": "Tue, 22 Dec 2026 17:00:00 GMT",
-      "first_discovered_at": "2026-12-22T23:48:14Z",
+      "title": "Amazon EC2 M9g instances are now available in additional regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+      "published_at": "2026-12-23T16:36:00Z",
+      "updated_at": "2026-12-23T16:36:00Z",
+      "date_raw": "Wed, 23 Dec 2026 16:36:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z",
       "event_type": "published",
-      "event_at": "2026-12-22T17:00:00Z"
+      "event_at": "2026-12-23T16:36:00Z"
     },
     {
-      "item_id": "97fc1f4bbc08629c6f023e20caff00a2dd16c508b961ccaed3f7d5ea8b025e8d",
+      "item_id": "3ec9b1e681179605bd5f0573c5c0c7286b3441cd6d7adde5066cbd4f5e6bed76",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-      "published_at": "2026-12-22T08:30:00Z",
-      "updated_at": "2026-12-22T08:30:00Z",
-      "date_raw": "Tue, 22 Dec 2026 08:30:00 GMT",
-      "first_discovered_at": "2026-12-22T23:48:14Z",
+      "title": "Amazon EC2 C9g instances are now available in additional regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+      "published_at": "2026-12-23T16:26:00Z",
+      "updated_at": "2026-12-23T16:26:00Z",
+      "date_raw": "Wed, 23 Dec 2026 16:26:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z",
       "event_type": "published",
-      "event_at": "2026-12-22T08:30:00Z"
+      "event_at": "2026-12-23T16:26:00Z"
     },
     {
-      "item_id": "ddb88f71caff576ff3212b4618888b9e8e6af48183f57f25f070cb5e738cf318",
+      "item_id": "b19c442e91d9ced45c4dbb12526c200302b0b6804f5d7f5d62db7546b971110f",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "AWS Organizations now protects primary email with multi-party approval",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
-      "published_at": "2026-12-22T08:00:00Z",
-      "updated_at": "2026-12-22T08:00:00Z",
-      "date_raw": "Tue, 22 Dec 2026 08:00:00 GMT",
-      "first_discovered_at": "2026-12-22T23:48:14Z",
+      "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+      "published_at": "2026-12-23T08:00:06Z",
+      "updated_at": "2026-12-23T08:00:06Z",
+      "date_raw": "Wed, 23 Dec 2026 08:00:06 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z",
       "event_type": "published",
-      "event_at": "2026-12-22T08:00:00Z"
+      "event_at": "2026-12-23T08:00:06Z"
+    },
+    {
+      "item_id": "04a5e8e30a8f54a15b572bfd4ba4ccfb8af5c144002f74e2ff1fb6bbba26b258",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Account Management now supports self-service account reopening",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+      "published_at": "2026-12-23T00:49:00Z",
+      "updated_at": "2026-12-23T00:49:00Z",
+      "date_raw": "Wed, 23 Dec 2026 00:49:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z",
+      "event_type": "published",
+      "event_at": "2026-12-23T00:49:00Z"
     }
   ],
   "recent_window_hours": 24

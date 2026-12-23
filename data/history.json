@@ -7523,9 +7523,163 @@
       "updated_at": "2026-12-22T08:00:00Z",
       "date_raw": "Tue, 22 Dec 2026 08:00:00 GMT",
       "first_discovered_at": "2026-12-22T23:48:14Z"
+    },
+    "958c97d94dc70d6bdce61bfcbd214cdbf20ebe3a433e0d1b8fd3bc4d2a120ed7": {
+      "item_id": "958c97d94dc70d6bdce61bfcbd214cdbf20ebe3a433e0d1b8fd3bc4d2a120ed7",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "New AWS experience now places builders in four additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+      "published_at": "2026-12-23T18:11:00Z",
+      "updated_at": "2026-12-23T18:11:00Z",
+      "date_raw": "Wed, 23 Dec 2026 18:11:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    "06da7cda881eb4a17d8ad8bd6e9fcbaeb835468e7cace9a64f1fad9b172c8702": {
+      "item_id": "06da7cda881eb4a17d8ad8bd6e9fcbaeb835468e7cace9a64f1fad9b172c8702",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+      "published_at": "2026-12-23T17:00:00Z",
+      "updated_at": "2026-12-23T17:00:00Z",
+      "date_raw": "Wed, 23 Dec 2026 17:00:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    "c12d28c7e16034efbed8ed48f33b3257db9e5b9a92263bc73bbeb19f6c3e3f10": {
+      "item_id": "c12d28c7e16034efbed8ed48f33b3257db9e5b9a92263bc73bbeb19f6c3e3f10",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 M9g instances are now available in additional regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+      "published_at": "2026-12-23T16:36:00Z",
+      "updated_at": "2026-12-23T16:36:00Z",
+      "date_raw": "Wed, 23 Dec 2026 16:36:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    "3ec9b1e681179605bd5f0573c5c0c7286b3441cd6d7adde5066cbd4f5e6bed76": {
+      "item_id": "3ec9b1e681179605bd5f0573c5c0c7286b3441cd6d7adde5066cbd4f5e6bed76",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 C9g instances are now available in additional regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+      "published_at": "2026-12-23T16:26:00Z",
+      "updated_at": "2026-12-23T16:26:00Z",
+      "date_raw": "Wed, 23 Dec 2026 16:26:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    "b19c442e91d9ced45c4dbb12526c200302b0b6804f5d7f5d62db7546b971110f": {
+      "item_id": "b19c442e91d9ced45c4dbb12526c200302b0b6804f5d7f5d62db7546b971110f",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+      "published_at": "2026-12-23T08:00:06Z",
+      "updated_at": "2026-12-23T08:00:06Z",
+      "date_raw": "Wed, 23 Dec 2026 08:00:06 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    "04a5e8e30a8f54a15b572bfd4ba4ccfb8af5c144002f74e2ff1fb6bbba26b258": {
+      "item_id": "04a5e8e30a8f54a15b572bfd4ba4ccfb8af5c144002f74e2ff1fb6bbba26b258",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Account Management now supports self-service account reopening",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+      "published_at": "2026-12-23T00:49:00Z",
+      "updated_at": "2026-12-23T00:49:00Z",
+      "date_raw": "Wed, 23 Dec 2026 00:49:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    "eccf5cd5ead964869d7a7ebe1fb2c9023a48d8967a20302c72d9f5af51452693": {
+      "item_id": "eccf5cd5ead964869d7a7ebe1fb2c9023a48d8967a20302c72d9f5af51452693",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+      "published_at": "2026-12-22T20:00:00Z",
+      "updated_at": "2026-12-22T20:00:00Z",
+      "date_raw": "Tue, 22 Dec 2026 20:00:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    "d2662a9344ce486ead39e76d722de5416dd2a2ea21794352033f6a9b50764573": {
+      "item_id": "d2662a9344ce486ead39e76d722de5416dd2a2ea21794352033f6a9b50764573",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
+      "published_at": "2026-12-22T15:50:00Z",
+      "updated_at": "2026-12-22T15:50:00Z",
+      "date_raw": "Tue, 22 Dec 2026 15:50:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    "0e5db82da8afee6df0188915ea68202ad3ec499247f5379d25a2f9e909731893": {
+      "item_id": "0e5db82da8afee6df0188915ea68202ad3ec499247f5379d25a2f9e909731893",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 M8gd instances are now available in additional regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
+      "published_at": "2026-12-22T15:47:00Z",
+      "updated_at": "2026-12-22T15:47:00Z",
+      "date_raw": "Tue, 22 Dec 2026 15:47:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    "0c615d80cc393744ce712d4b2f9369c9faeb2d191df342bd76fe3642a2e721c6": {
+      "item_id": "0c615d80cc393744ce712d4b2f9369c9faeb2d191df342bd76fe3642a2e721c6",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+      "published_at": "2026-12-22T15:40:00Z",
+      "updated_at": "2026-12-22T15:40:00Z",
+      "date_raw": "Tue, 22 Dec 2026 15:40:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    "3599f8b36638a3e1c219807c7c6a399cc6603a2d881ccbc7c5f34093bc0fe9e8": {
+      "item_id": "3599f8b36638a3e1c219807c7c6a399cc6603a2d881ccbc7c5f34093bc0fe9e8",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
+      "published_at": "2026-12-22T15:37:00Z",
+      "updated_at": "2026-12-22T15:37:00Z",
+      "date_raw": "Tue, 22 Dec 2026 15:37:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    "5d812be78caba74a2807738bc5eadd1d2ec7fea9d61927ebd09fe2c48a2f8c6b": {
+      "item_id": "5d812be78caba74a2807738bc5eadd1d2ec7fea9d61927ebd09fe2c48a2f8c6b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 C8gd instances now available in Europe (Paris) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
+      "published_at": "2026-12-22T15:34:00Z",
+      "updated_at": "2026-12-22T15:34:00Z",
+      "date_raw": "Tue, 22 Dec 2026 15:34:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    "fc4f288e182f8051703fd88300c23e24742d75cbc6d55c235d806148a8378e6b": {
+      "item_id": "fc4f288e182f8051703fd88300c23e24742d75cbc6d55c235d806148a8378e6b",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
+      "published_at": "2026-12-22T08:00:00Z",
+      "updated_at": "2026-12-22T08:00:00Z",
+      "date_raw": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
+    },
+    "e5805b35f3818287acd108c2304d921cd78bec27435f73d469fbd465a1b90a5a": {
+      "item_id": "e5805b35f3818287acd108c2304d921cd78bec27435f73d469fbd465a1b90a5a",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+      "published_at": "2026-12-21T23:00:00Z",
+      "updated_at": "2026-12-21T23:00:00Z",
+      "date_raw": "Mon, 21 Dec 2026 23:00:00 GMT",
+      "first_discovered_at": "2026-12-23T23:42:43Z"
     }
   },
-  "last_run_at": "2026-12-22T23:48:14Z",
+  "last_run_at": "2026-12-23T23:42:43Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -7862,6 +8016,12 @@
     "9ad9d8b0b10df8d874812004619dd8ff1575762115954738e8d42861d4be6b2d": "2026-12-22T23:48:14Z",
     "29a6216b797c404784322f25f9d042bf5b6fa9067210cb7811b6e7c2d4d2a2bb": "2026-12-22T23:48:14Z",
     "a1241911cd06dc14f3e877635a758e54c824060bf62e7b9274f507cd7c5812aa": "2026-12-22T23:48:14Z",
-    "b5e47bcaa789651bef76b663d203ad513e3c5091d40354cdb39d5bfed35bf90a": "2026-12-22T23:48:14Z"
+    "b5e47bcaa789651bef76b663d203ad513e3c5091d40354cdb39d5bfed35bf90a": "2026-12-22T23:48:14Z",
+    "36e09425a134ece4473d74d4a5d8a09726310f592f879b9ecb59adc69e423dec": "2026-12-23T23:42:43Z",
+    "3b8f7bedafae5d70b47c9de0ad024eecd1bc977b0265a0bdd6f62c8bf205ec8f": "2026-12-23T23:42:43Z",
+    "4fcf8c96f92d12a30c67b3e3b9032eff9a6f9d22ff0249461bc963d49e033dbc": "2026-12-23T23:42:43Z",
+    "7511a8f826cfd5c63b02dd5f8b4a8d2a21f3182b00c13013b88b29d75d564e0e": "2026-12-23T23:42:43Z",
+    "c7196cfeb330c0779f8d9ed866d30baa8ef9eb1fb52b4a6e469b5fd5ce22767c": "2026-12-23T23:42:43Z",
+    "6a82e8db083bb90ec6841947b05abc863aa916ad463837472266cccc967464d5": "2026-12-23T23:42:43Z"
   }
 }
