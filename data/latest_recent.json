@@ -1,84 +1,32 @@
 {
-  "run_at": "2026-12-23T23:42:43Z",
+  "run_at": "2026-12-24T23:26:47Z",
   "window_hours": 24,
   "items": [
     {
-      "item_id": "958c97d94dc70d6bdce61bfcbd214cdbf20ebe3a433e0d1b8fd3bc4d2a120ed7",
+      "item_id": "acd144570ad440d1ff486b6f396e6b0fbd7cf3f4f20fa15bed497e6bc18ff52c",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "New AWS experience now places builders in four additional AWS Regions",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
-      "published_at": "2026-12-23T18:11:00Z",
-      "updated_at": "2026-12-23T18:11:00Z",
-      "date_raw": "Wed, 23 Dec 2026 18:11:00 GMT",
-      "first_discovered_at": "2026-12-23T23:42:43Z",
+      "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+      "published_at": "2026-12-24T18:09:00Z",
+      "updated_at": "2026-12-24T18:09:00Z",
+      "date_raw": "Thu, 24 Dec 2026 18:09:00 GMT",
+      "first_discovered_at": "2026-12-24T23:26:47Z",
       "event_type": "published",
-      "event_at": "2026-12-23T18:11:00Z"
+      "event_at": "2026-12-24T18:09:00Z"
     },
     {
-      "item_id": "06da7cda881eb4a17d8ad8bd6e9fcbaeb835468e7cace9a64f1fad9b172c8702",
+      "item_id": "1d9ff128b044133a6407c80dce80113d612d4309a88e976f7fe577d5e6329b6f",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
-      "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
-      "published_at": "2026-12-23T17:00:00Z",
-      "updated_at": "2026-12-23T17:00:00Z",
-      "date_raw": "Wed, 23 Dec 2026 17:00:00 GMT",
-      "first_discovered_at": "2026-12-23T23:42:43Z",
+      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+      "published_at": "2026-12-24T08:30:00Z",
+      "updated_at": "2026-12-24T08:30:00Z",
+      "date_raw": "Thu, 24 Dec 2026 08:30:00 GMT",
+      "first_discovered_at": "2026-12-24T23:26:47Z",
       "event_type": "published",
-      "event_at": "2026-12-23T17:00:00Z"
-    },
-    {
-      "item_id": "c12d28c7e16034efbed8ed48f33b3257db9e5b9a92263bc73bbeb19f6c3e3f10",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon EC2 M9g instances are now available in additional regions",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
-      "published_at": "2026-12-23T16:36:00Z",
-      "updated_at": "2026-12-23T16:36:00Z",
-      "date_raw": "Wed, 23 Dec 2026 16:36:00 GMT",
-      "first_discovered_at": "2026-12-23T23:42:43Z",
-      "event_type": "published",
-      "event_at": "2026-12-23T16:36:00Z"
-    },
-    {
-      "item_id": "3ec9b1e681179605bd5f0573c5c0c7286b3441cd6d7adde5066cbd4f5e6bed76",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon EC2 C9g instances are now available in additional regions",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
-      "published_at": "2026-12-23T16:26:00Z",
-      "updated_at": "2026-12-23T16:26:00Z",
-      "date_raw": "Wed, 23 Dec 2026 16:26:00 GMT",
-      "first_discovered_at": "2026-12-23T23:42:43Z",
-      "event_type": "published",
-      "event_at": "2026-12-23T16:26:00Z"
-    },
-    {
-      "item_id": "b19c442e91d9ced45c4dbb12526c200302b0b6804f5d7f5d62db7546b971110f",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
-      "published_at": "2026-12-23T08:00:06Z",
-      "updated_at": "2026-12-23T08:00:06Z",
-      "date_raw": "Wed, 23 Dec 2026 08:00:06 GMT",
-      "first_discovered_at": "2026-12-23T23:42:43Z",
-      "event_type": "published",
-      "event_at": "2026-12-23T08:00:06Z"
-    },
-    {
-      "item_id": "04a5e8e30a8f54a15b572bfd4ba4ccfb8af5c144002f74e2ff1fb6bbba26b258",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "AWS Account Management now supports self-service account reopening",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
-      "published_at": "2026-12-23T00:49:00Z",
-      "updated_at": "2026-12-23T00:49:00Z",
-      "date_raw": "Wed, 23 Dec 2026 00:49:00 GMT",
-      "first_discovered_at": "2026-12-23T23:42:43Z",
-      "event_type": "published",
-      "event_at": "2026-12-23T00:49:00Z"
+      "event_at": "2026-12-24T08:30:00Z"
     }
   ]
 }
