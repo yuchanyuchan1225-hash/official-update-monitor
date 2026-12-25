@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-24T23:26:47Z",
+  "run_at": "2026-12-25T23:25:04Z",
   "sources": [
     {
-      "run_at": "2026-12-24T23:26:47Z",
+      "run_at": "2026-12-25T23:25:04Z",
       "source_id": "aws_whats_new",
       "vendor": "AWS",
       "source_url": "https://aws.amazon.com/new/feed/",
@@ -12,12 +12,12 @@
       "final_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "content_type": "application/rss+xml",
       "items_parsed": 100,
-      "new_items": 7,
-      "recent_new_items": 2,
+      "new_items": 0,
+      "recent_new_items": 0,
       "error": null
     },
     {
-      "run_at": "2026-12-24T23:26:47Z",
+      "run_at": "2026-12-25T23:25:04Z",
       "source_id": "azure_updates",
       "vendor": "Azure",
       "source_url": "https://azure.microsoft.com/en-us/updates/",
@@ -32,7 +32,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-24T23:26:47Z",
+      "run_at": "2026-12-25T23:25:04Z",
       "source_id": "meta_marketing_api",
       "vendor": "Meta Marketing API",
       "source_url": "https://developers.facebook.com/docs/graph-api/changelog/versions/?locale=en_US",
@@ -47,7 +47,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-24T23:26:47Z",
+      "run_at": "2026-12-25T23:25:04Z",
       "source_id": "salesforce_release_notes",
       "vendor": "Salesforce",
       "source_url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_change_log.htm&language=en_US&type=5",
@@ -62,7 +62,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-24T23:26:47Z",
+      "run_at": "2026-12-25T23:25:04Z",
       "source_id": "hubspot_product_blog",
       "vendor": "HubSpot",
       "source_url": "https://product.hubspot.com/blog/rss.xml",
@@ -77,7 +77,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-24T23:26:47Z",
+      "run_at": "2026-12-25T23:25:04Z",
       "source_id": "adobe_experience_cloud",
       "vendor": "Adobe Experience Cloud",
       "source_url": "https://experienceleague.adobe.com/en/docs/release-notes/experience-cloud/current",
@@ -92,7 +92,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-24T23:26:47Z",
+      "run_at": "2026-12-25T23:25:04Z",
       "source_id": "braze_releases",
       "vendor": "Braze",
       "source_url": "https://www.braze.com/docs/releases",
@@ -107,7 +107,7 @@
       "error": null
     },
     {
-      "run_at": "2026-12-24T23:26:47Z",
+      "run_at": "2026-12-25T23:25:04Z",
       "source_id": "dotdigital_personalization",
       "vendor": "Dotdigital",
       "source_url": "https://personalization.help.dotdigital.com/en/articles/18226397-4-november-2026-personalization-release-notes",
@@ -122,112 +122,7 @@
       "error": null
     }
   ],
-  "new_items": [
-    {
-      "item_id": "acd144570ad440d1ff486b6f396e6b0fbd7cf3f4f20fa15bed497e6bc18ff52c",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
-      "published_at": "2026-12-24T18:09:00Z",
-      "updated_at": "2026-12-24T18:09:00Z",
-      "date_raw": "Thu, 24 Dec 2026 18:09:00 GMT",
-      "first_discovered_at": "2026-12-24T23:26:47Z"
-    },
-    {
-      "item_id": "1d9ff128b044133a6407c80dce80113d612d4309a88e976f7fe577d5e6329b6f",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-      "published_at": "2026-12-24T08:30:00Z",
-      "updated_at": "2026-12-24T08:30:00Z",
-      "date_raw": "Thu, 24 Dec 2026 08:30:00 GMT",
-      "first_discovered_at": "2026-12-24T23:26:47Z"
-    },
-    {
-      "item_id": "187edd3c1ef5184d3113bdf0c4ec48082db82c7012943c4cd15ea4da95808890",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
-      "published_at": "2026-12-23T22:23:00Z",
-      "updated_at": "2026-12-23T22:23:00Z",
-      "date_raw": "Wed, 23 Dec 2026 22:23:00 GMT",
-      "first_discovered_at": "2026-12-24T23:26:47Z"
-    },
-    {
-      "item_id": "f3061202e46be2f3d9ddae9d469bdc3069371eaa0669b8e87020f48cda5d12d4",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
-      "published_at": "2026-12-23T20:37:00Z",
-      "updated_at": "2026-12-23T20:37:00Z",
-      "date_raw": "Wed, 23 Dec 2026 20:37:00 GMT",
-      "first_discovered_at": "2026-12-24T23:26:47Z"
-    },
-    {
-      "item_id": "f65dec32d2a482d5e0bba8b2a9825a699df5b24480d9796e6a657003791d322e",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
-      "published_at": "2026-12-23T16:00:00Z",
-      "updated_at": "2026-12-23T16:00:00Z",
-      "date_raw": "Wed, 23 Dec 2026 16:00:00 GMT",
-      "first_discovered_at": "2026-12-24T23:26:47Z"
-    },
-    {
-      "item_id": "a2b26988c86a7f1123532d7541c319849d3c3b2ff800d709584c126ce0fb4da0",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "AWS Continuum for penetration testing now includes post-quantum TLS checks",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-pq-tls-checks/",
-      "published_at": "2026-12-16T22:37:00Z",
-      "updated_at": "2026-12-16T22:37:00Z",
-      "date_raw": "Wed, 16 Dec 2026 22:37:00 GMT",
-      "first_discovered_at": "2026-12-24T23:26:47Z"
-    },
-    {
-      "item_id": "fdd24b77dab2b9b80151d013c871659fb42735190d9d037fe4aec6923f6a9e53",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon Connect Customer now supports voicemail for contact center agents",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-voicemail-ga/",
-      "published_at": "2026-12-16T08:00:00Z",
-      "updated_at": "2026-12-16T08:00:00Z",
-      "date_raw": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "first_discovered_at": "2026-12-24T23:26:47Z"
-    }
-  ],
-  "recent_new_items": [
-    {
-      "item_id": "acd144570ad440d1ff486b6f396e6b0fbd7cf3f4f20fa15bed497e6bc18ff52c",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
-      "published_at": "2026-12-24T18:09:00Z",
-      "updated_at": "2026-12-24T18:09:00Z",
-      "date_raw": "Thu, 24 Dec 2026 18:09:00 GMT",
-      "first_discovered_at": "2026-12-24T23:26:47Z",
-      "event_type": "published",
-      "event_at": "2026-12-24T18:09:00Z"
-    },
-    {
-      "item_id": "1d9ff128b044133a6407c80dce80113d612d4309a88e976f7fe577d5e6329b6f",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-      "published_at": "2026-12-24T08:30:00Z",
-      "updated_at": "2026-12-24T08:30:00Z",
-      "date_raw": "Thu, 24 Dec 2026 08:30:00 GMT",
-      "first_discovered_at": "2026-12-24T23:26:47Z",
-      "event_type": "published",
-      "event_at": "2026-12-24T08:30:00Z"
-    }
-  ],
+  "new_items": [],
+  "recent_new_items": [],
   "recent_window_hours": 24
 }

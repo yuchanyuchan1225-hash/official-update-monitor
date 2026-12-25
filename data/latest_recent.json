@@ -1,32 +1,5 @@
 {
-  "run_at": "2026-12-24T23:26:47Z",
+  "run_at": "2026-12-25T23:25:04Z",
   "window_hours": 24,
-  "items": [
-    {
-      "item_id": "acd144570ad440d1ff486b6f396e6b0fbd7cf3f4f20fa15bed497e6bc18ff52c",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
-      "published_at": "2026-12-24T18:09:00Z",
-      "updated_at": "2026-12-24T18:09:00Z",
-      "date_raw": "Thu, 24 Dec 2026 18:09:00 GMT",
-      "first_discovered_at": "2026-12-24T23:26:47Z",
-      "event_type": "published",
-      "event_at": "2026-12-24T18:09:00Z"
-    },
-    {
-      "item_id": "1d9ff128b044133a6407c80dce80113d612d4309a88e976f7fe577d5e6329b6f",
-      "source_id": "aws_whats_new",
-      "vendor": "AWS",
-      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-      "published_at": "2026-12-24T08:30:00Z",
-      "updated_at": "2026-12-24T08:30:00Z",
-      "date_raw": "Thu, 24 Dec 2026 08:30:00 GMT",
-      "first_discovered_at": "2026-12-24T23:26:47Z",
-      "event_type": "published",
-      "event_at": "2026-12-24T08:30:00Z"
-    }
-  ]
+  "items": []
 }
