@@ -7754,9 +7754,31 @@
       "updated_at": "2026-12-16T08:00:00Z",
       "date_raw": "Wed, 16 Dec 2026 08:00:00 GMT",
       "first_discovered_at": "2026-12-24T23:26:47Z"
+    },
+    "915209d9d3da40cd4c5339fa1844fb2711b13862278f1a6546fe809b36db693e": {
+      "item_id": "915209d9d3da40cd4c5339fa1844fb2711b13862278f1a6546fe809b36db693e",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+      "published_at": "2026-12-28T18:31:00Z",
+      "updated_at": "2026-12-28T18:31:00Z",
+      "date_raw": "Mon, 28 Dec 2026 18:31:00 GMT",
+      "first_discovered_at": "2026-12-29T02:21:36Z"
+    },
+    "0bc7ab40eaa997047dc7edd330f5c8be9a0934c184dac7372d217f36a8c4c1cc": {
+      "item_id": "0bc7ab40eaa997047dc7edd330f5c8be9a0934c184dac7372d217f36a8c4c1cc",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+      "published_at": "2026-12-28T15:00:00Z",
+      "updated_at": "2026-12-28T15:00:00Z",
+      "date_raw": "Mon, 28 Dec 2026 15:00:00 GMT",
+      "first_discovered_at": "2026-12-29T02:21:36Z"
     }
   },
-  "last_run_at": "2026-12-27T22:50:53Z",
+  "last_run_at": "2026-12-29T02:21:36Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -8101,6 +8123,8 @@
     "c7196cfeb330c0779f8d9ed866d30baa8ef9eb1fb52b4a6e469b5fd5ce22767c": "2026-12-23T23:42:43Z",
     "6a82e8db083bb90ec6841947b05abc863aa916ad463837472266cccc967464d5": "2026-12-23T23:42:43Z",
     "fec017aea82b642f954df45e54df3b7b6fb17d625bb9e2b7b6a2fa8398cdb43e": "2026-12-24T23:26:47Z",
-    "0ae75aa2881a8a933764054a6a6efbdd090175434af55b971a5277048e3116b7": "2026-12-24T23:26:47Z"
+    "0ae75aa2881a8a933764054a6a6efbdd090175434af55b971a5277048e3116b7": "2026-12-24T23:26:47Z",
+    "1a650637e25ab25e65fb8fe1800ca0642aa6c1a137d1504767e7c184777c02a8": "2026-12-29T02:21:36Z",
+    "3a26d4972100f3e580a760ea71da2cc9109ae2a474b08f52787e78444197dcae": "2026-12-29T02:21:36Z"
   }
 }

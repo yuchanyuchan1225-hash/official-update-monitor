@@ -1,5 +1,32 @@
 {
-  "run_at": "2026-12-27T22:50:53Z",
+  "run_at": "2026-12-29T02:21:36Z",
   "window_hours": 24,
-  "items": []
+  "items": [
+    {
+      "item_id": "915209d9d3da40cd4c5339fa1844fb2711b13862278f1a6546fe809b36db693e",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+      "published_at": "2026-12-28T18:31:00Z",
+      "updated_at": "2026-12-28T18:31:00Z",
+      "date_raw": "Mon, 28 Dec 2026 18:31:00 GMT",
+      "first_discovered_at": "2026-12-29T02:21:36Z",
+      "event_type": "published",
+      "event_at": "2026-12-28T18:31:00Z"
+    },
+    {
+      "item_id": "0bc7ab40eaa997047dc7edd330f5c8be9a0934c184dac7372d217f36a8c4c1cc",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+      "published_at": "2026-12-28T15:00:00Z",
+      "updated_at": "2026-12-28T15:00:00Z",
+      "date_raw": "Mon, 28 Dec 2026 15:00:00 GMT",
+      "first_discovered_at": "2026-12-29T02:21:36Z",
+      "event_type": "published",
+      "event_at": "2026-12-28T15:00:00Z"
+    }
+  ]
 }
