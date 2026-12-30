@@ -7776,9 +7776,42 @@
       "updated_at": "2026-12-28T15:00:00Z",
       "date_raw": "Mon, 28 Dec 2026 15:00:00 GMT",
       "first_discovered_at": "2026-12-29T02:21:36Z"
+    },
+    "005756ea426b8f63c6738a85f632931558cd4d9625e466b2a5904d963b162a8e": {
+      "item_id": "005756ea426b8f63c6738a85f632931558cd4d9625e466b2a5904d963b162a8e",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+      "published_at": "2026-12-29T19:50:00Z",
+      "updated_at": "2026-12-29T19:50:00Z",
+      "date_raw": "Tue, 29 Dec 2026 19:50:00 GMT",
+      "first_discovered_at": "2026-12-30T00:32:10Z"
+    },
+    "7bb3a9afe86bcfb99a46ace8b3e87f3cf2f9913c34944d10e496a1c94da68576": {
+      "item_id": "7bb3a9afe86bcfb99a46ace8b3e87f3cf2f9913c34944d10e496a1c94da68576",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+      "published_at": "2026-12-29T18:00:00Z",
+      "updated_at": "2026-12-29T18:00:00Z",
+      "date_raw": "Tue, 29 Dec 2026 18:00:00 GMT",
+      "first_discovered_at": "2026-12-30T00:32:10Z"
+    },
+    "9dbf0924ca86250ef434dabcb127f4e059077fa1af013424c106ce85493c2263": {
+      "item_id": "9dbf0924ca86250ef434dabcb127f4e059077fa1af013424c106ce85493c2263",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+      "published_at": "2026-12-29T17:00:13Z",
+      "updated_at": "2026-12-29T17:00:13Z",
+      "date_raw": "Tue, 29 Dec 2026 17:00:13 GMT",
+      "first_discovered_at": "2026-12-30T00:32:10Z"
     }
   },
-  "last_run_at": "2026-12-29T02:21:36Z",
+  "last_run_at": "2026-12-30T00:32:10Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -8125,6 +8158,9 @@
     "fec017aea82b642f954df45e54df3b7b6fb17d625bb9e2b7b6a2fa8398cdb43e": "2026-12-24T23:26:47Z",
     "0ae75aa2881a8a933764054a6a6efbdd090175434af55b971a5277048e3116b7": "2026-12-24T23:26:47Z",
     "1a650637e25ab25e65fb8fe1800ca0642aa6c1a137d1504767e7c184777c02a8": "2026-12-29T02:21:36Z",
-    "3a26d4972100f3e580a760ea71da2cc9109ae2a474b08f52787e78444197dcae": "2026-12-29T02:21:36Z"
+    "3a26d4972100f3e580a760ea71da2cc9109ae2a474b08f52787e78444197dcae": "2026-12-29T02:21:36Z",
+    "61310800fb6f9b3473a4098b61d25f413879e793f0764d3f1f915c5af2454e5d": "2026-12-30T00:32:10Z",
+    "3ca5d2926b8d67b844f0d0d21e76c0ddc597d9b664b73758f7d60cbd1e7a7d76": "2026-12-30T00:32:10Z",
+    "a724190000fe9270db349be0216da15c90b47c81acbb87bf88b34134ffd6ab46": "2026-12-30T00:32:10Z"
   }
 }
