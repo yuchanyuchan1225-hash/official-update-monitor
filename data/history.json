@@ -7809,9 +7809,20 @@
       "updated_at": "2026-12-29T17:00:13Z",
       "date_raw": "Tue, 29 Dec 2026 17:00:13 GMT",
       "first_discovered_at": "2026-12-30T00:32:10Z"
+    },
+    "75c8069a24b7bad1769bf48df1a5ad5b4c1e3daa9c3079a86956275c5e5758d9": {
+      "item_id": "75c8069a24b7bad1769bf48df1a5ad5b4c1e3daa9c3079a86956275c5e5758d9",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
+      "published_at": "2026-12-29T17:10:00Z",
+      "updated_at": "2026-12-29T17:10:00Z",
+      "date_raw": "Tue, 29 Dec 2026 17:10:00 GMT",
+      "first_discovered_at": "2026-12-31T00:26:36Z"
     }
   },
-  "last_run_at": "2026-12-30T00:32:10Z",
+  "last_run_at": "2026-12-31T00:26:36Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
