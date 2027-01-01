@@ -7820,9 +7820,31 @@
       "updated_at": "2026-12-29T17:10:00Z",
       "date_raw": "Tue, 29 Dec 2026 17:10:00 GMT",
       "first_discovered_at": "2026-12-31T00:26:36Z"
+    },
+    "fa703ba9ed1e994b1cd38d3b5eebe9db6ad67bf8820eae716b00fa908b306576": {
+      "item_id": "fa703ba9ed1e994b1cd38d3b5eebe9db6ad67bf8820eae716b00fa908b306576",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/",
+      "published_at": "2026-12-31T19:46:00Z",
+      "updated_at": "2026-12-31T19:46:00Z",
+      "date_raw": "Thu, 31 Dec 2026 19:46:00 GMT",
+      "first_discovered_at": "2027-01-01T00:25:50Z"
+    },
+    "c7068afa429965f7a536e6933beb916ee227040348ce9b3d4992fa5e9c90a87e": {
+      "item_id": "c7068afa429965f7a536e6933beb916ee227040348ce9b3d4992fa5e9c90a87e",
+      "source_id": "aws_whats_new",
+      "vendor": "AWS",
+      "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+      "published_at": "2026-12-30T20:33:00Z",
+      "updated_at": "2026-12-30T20:33:00Z",
+      "date_raw": "Wed, 30 Dec 2026 20:33:00 GMT",
+      "first_discovered_at": "2027-01-01T00:25:50Z"
     }
   },
-  "last_run_at": "2026-12-31T00:26:36Z",
+  "last_run_at": "2027-01-01T00:25:50Z",
   "reported_events": {
     "21959bb0a97af32d67c62937bae3b93bdc483adf8c8bc4d50f65989d64e73204": "2026-11-20T02:56:20Z",
     "2be8fb63bf83fe92b38f78157da47952c875760b91dc9954506d50fc1e4ed8c3": "2026-11-20T02:56:20Z",
@@ -8172,6 +8194,7 @@
     "3a26d4972100f3e580a760ea71da2cc9109ae2a474b08f52787e78444197dcae": "2026-12-29T02:21:36Z",
     "61310800fb6f9b3473a4098b61d25f413879e793f0764d3f1f915c5af2454e5d": "2026-12-30T00:32:10Z",
     "3ca5d2926b8d67b844f0d0d21e76c0ddc597d9b664b73758f7d60cbd1e7a7d76": "2026-12-30T00:32:10Z",
-    "a724190000fe9270db349be0216da15c90b47c81acbb87bf88b34134ffd6ab46": "2026-12-30T00:32:10Z"
+    "a724190000fe9270db349be0216da15c90b47c81acbb87bf88b34134ffd6ab46": "2026-12-30T00:32:10Z",
+    "cda32559046ccc2f18b6e8acdbb8222f11d4f06512b8287c482d8b64c27ff4ee": "2027-01-01T00:25:50Z"
   }
 }
